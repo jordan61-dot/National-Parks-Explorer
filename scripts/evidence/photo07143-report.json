@@ -1443,19 +1443,19 @@
     "governors-island-national-monument": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-11-21T07:39:08.743496+00:00",
+      "lastChecked": "2026-11-28T23:48:47.610600+00:00",
       "errors": []
     },
     "grand-portage-national-monument": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-11-21T07:39:19.105793+00:00",
+      "lastChecked": "2026-11-28T23:48:57.561831+00:00",
       "errors": []
     },
     "hagerman-fossil-beds-national-monument": {
       "accepted": 0,
       "candidates": 6,
-      "lastChecked": "2026-11-21T07:39:26.159750+00:00",
+      "lastChecked": "2026-11-28T23:49:06.377051+00:00",
       "errors": [
         "asset cab0759e-1dd8-b71b-0b77-a5ec54290734: duplicate image content"
       ]
@@ -1463,103 +1463,103 @@
     "hohokam-pima-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-21T07:39:30.022675+00:00",
+      "lastChecked": "2026-11-28T23:49:11.183262+00:00",
       "errors": []
     },
     "hovenweep-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-21T07:39:35.557969+00:00",
+      "lastChecked": "2026-11-28T23:49:17.112468+00:00",
       "errors": []
     },
     "jewel-cave-national-monument": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-11-21T07:39:45.759678+00:00",
+      "lastChecked": "2026-11-28T23:49:26.943345+00:00",
       "errors": []
     },
     "john-day-fossil-beds-national-monument": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-11-21T07:39:57.238604+00:00",
+      "lastChecked": "2026-11-28T23:49:47.669660+00:00",
       "errors": []
     },
     "katahdin-woods-and-waters-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-21T07:40:05.584490+00:00",
+      "lastChecked": "2026-11-28T23:49:58.047597+00:00",
       "errors": []
     },
     "lava-beds-national-monument": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-11-21T07:40:14.031769+00:00",
+      "lastChecked": "2026-11-28T23:50:08.215720+00:00",
       "errors": []
     },
     "little-bighorn-battlefield-national-monument": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-11-21T07:40:24.890237+00:00",
+      "lastChecked": "2026-11-28T23:50:19.995381+00:00",
       "errors": []
     },
     "medgar-and-myrlie-evers-home-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-21T07:40:32.150120+00:00",
+      "lastChecked": "2026-11-28T23:50:28.179969+00:00",
       "errors": []
     },
     "mill-springs-battlefield-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-21T07:40:47.336836+00:00",
+      "lastChecked": "2026-11-28T23:50:40.088519+00:00",
       "errors": []
     },
     "montezuma-castle-national-monument": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-11-21T07:40:52.902363+00:00",
+      "lastChecked": "2026-11-28T23:50:46.728267+00:00",
       "errors": []
     },
     "muir-woods-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-21T07:41:01.161600+00:00",
+      "lastChecked": "2026-11-28T23:50:56.487635+00:00",
       "errors": []
     },
     "natural-bridges-national-monument": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-11-21T07:41:10.044503+00:00",
+      "lastChecked": "2026-11-28T23:51:06.850218+00:00",
       "errors": []
     },
     "navajo-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-21T13:26:12.602188+00:00",
+      "lastChecked": "2026-11-28T23:51:12.452331+00:00",
       "errors": []
     },
     "oregon-caves-national-monument-and-preserve": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-11-21T13:26:25.657392+00:00",
+      "lastChecked": "2026-11-28T23:51:22.790563+00:00",
       "errors": []
     },
     "organ-pipe-cactus-national-monument": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-11-21T13:26:35.252297+00:00",
+      "lastChecked": "2026-11-28T23:51:32.637829+00:00",
       "errors": []
     },
     "petroglyph-national-monument": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-11-21T13:26:41.371471+00:00",
+      "lastChecked": "2026-11-28T23:51:40.385018+00:00",
       "errors": []
     },
     "pipe-spring-national-monument": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-11-21T13:26:52.983153+00:00",
+      "lastChecked": "2026-11-28T23:51:51.628094+00:00",
       "errors": []
     },
     "pipestone-national-monument": {
