@@ -2165,7 +2165,7 @@
     "mojave-national-preserve": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-11-22T19:17:45.742460+00:00",
+      "lastChecked": "2026-12-03T07:56:14.841587+00:00",
       "errors": [
         "asset e5e106fb-9588-4f77-af8a-af059096564a: no verified small image"
       ]
@@ -2173,67 +2173,67 @@
     "noatak-national-preserve": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-11-22T19:17:50.608388+00:00",
+      "lastChecked": "2026-12-03T07:56:22.616999+00:00",
       "errors": []
     },
     "tallgrass-prairie-national-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-22T19:17:58.918145+00:00",
+      "lastChecked": "2026-12-03T07:56:53.293929+00:00",
       "errors": []
     },
     "timucuan-ecological-and-historic-preserve": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-11-22T19:18:04.877933+00:00",
+      "lastChecked": "2026-12-03T07:56:59.887020+00:00",
       "errors": []
     },
     "valles-caldera-national-preserve": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-11-22T19:18:12.854287+00:00",
+      "lastChecked": "2026-12-03T07:57:14.220905+00:00",
       "errors": []
     },
     "wrangell-st-elias-national-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-22T19:18:24.600133+00:00",
+      "lastChecked": "2026-12-03T07:58:03.060925+00:00",
       "errors": []
     },
     "yukon-charley-rivers-national-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-22T19:18:34.519702+00:00",
+      "lastChecked": "2026-12-03T07:58:47.182335+00:00",
       "errors": []
     },
     "city-of-rocks-national-reserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-22T19:18:41.235093+00:00",
+      "lastChecked": "2026-12-03T07:59:36.333217+00:00",
       "errors": []
     },
     "ebey-s-landing-national-historical-reserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-22T19:18:48.860698+00:00",
+      "lastChecked": "2026-12-03T07:59:55.485484+00:00",
       "errors": []
     },
     "amistad-national-recreation-area": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-11-22T19:18:54.063705+00:00",
+      "lastChecked": "2026-12-03T08:00:08.567099+00:00",
       "errors": []
     },
     "bighorn-canyon-national-recreation-area": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-22T19:19:06.745253+00:00",
+      "lastChecked": "2026-12-03T08:00:29.937009+00:00",
       "errors": []
     },
     "boston-harbor-islands-national-recreation-area": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-22T19:19:27.002313+00:00",
+      "lastChecked": "2026-12-03T08:01:10.559043+00:00",
       "errors": [
         "asset b92b8a61-e2fe-4239-90b7-1f6c29d0e837: duplicate image content"
       ]
@@ -2241,49 +2241,49 @@
     "chattahoochee-river-national-recreation-area": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-22T19:19:34.355311+00:00",
+      "lastChecked": "2026-12-03T08:01:20.706394+00:00",
       "errors": []
     },
     "chickasaw-national-recreation-area": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-11-22T19:19:45.164055+00:00",
+      "lastChecked": "2026-12-03T08:01:32.104332+00:00",
       "errors": []
     },
     "curecanti-national-recreation-area": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-11-22T19:19:52.184355+00:00",
+      "lastChecked": "2026-12-03T08:01:44.267714+00:00",
       "errors": []
     },
     "delaware-water-gap-national-recreation-area": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-23T01:45:26.205304+00:00",
+      "lastChecked": "2026-12-03T08:02:19.085010+00:00",
       "errors": []
     },
     "gateway-national-recreation-area": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-11-23T01:45:38.421345+00:00",
+      "lastChecked": "2026-12-03T08:02:34.778627+00:00",
       "errors": []
     },
     "gauley-river-national-recreation-area": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-11-23T01:45:51.055247+00:00",
+      "lastChecked": "2026-12-03T08:02:46.599264+00:00",
       "errors": []
     },
     "glen-canyon-national-recreation-area": {
       "accepted": 0,
       "candidates": 6,
-      "lastChecked": "2026-11-23T01:46:09.615825+00:00",
+      "lastChecked": "2026-12-03T08:03:18.818989+00:00",
       "errors": []
     },
     "golden-gate-national-recreation-area": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-23T01:46:24.807732+00:00",
+      "lastChecked": "2026-12-03T08:03:38.177610+00:00",
       "errors": []
     },
     "lake-chelan-national-recreation-area": {
