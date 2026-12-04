@@ -2409,122 +2409,144 @@
     "upper-delaware-scenic-and-recreational-river": {
       "accepted": 0,
       "candidates": 6,
-      "lastChecked": "2026-11-23T08:00:41.746736+00:00",
+      "lastChecked": "2026-12-04T21:02:24.101523+00:00",
       "errors": []
     },
     "appalachian-national-scenic-trail": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-11-23T08:00:48.323088+00:00",
+      "lastChecked": "2026-12-04T21:02:37.615669+00:00",
       "errors": []
     },
     "ice-age-national-scenic-trail": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-11-23T08:00:57.355558+00:00",
-      "errors": []
+      "lastChecked": "2026-12-04T21:03:14.994081+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "natchez-trace-national-scenic-trail": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-11-23T08:01:09.194989+00:00",
-      "errors": []
+      "lastChecked": "2026-12-04T21:03:25.590300+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "new-england-national-scenic-trail": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-23T08:01:15.696774+00:00",
+      "lastChecked": "2026-12-04T21:03:56.487934+00:00",
       "errors": []
     },
     "north-country-national-scenic-trail": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-11-23T08:01:23.632730+00:00",
+      "lastChecked": "2026-12-04T21:04:19.813163+00:00",
       "errors": []
     },
     "potomac-heritage-national-scenic-trail": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-11-23T08:01:31.283952+00:00",
-      "errors": []
+      "lastChecked": "2026-12-04T21:04:35.617282+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "assateague-island-national-seashore": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-11-23T08:01:38.453694+00:00",
-      "errors": []
+      "lastChecked": "2026-12-04T21:04:48.879132+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "canaveral-national-seashore": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-11-23T08:01:43.939314+00:00",
-      "errors": []
+      "lastChecked": "2026-12-04T21:05:01.363409+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "cape-cod-national-seashore": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-11-23T08:01:58.647599+00:00",
-      "errors": []
+      "lastChecked": "2026-12-04T21:05:11.961822+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "cape-hatteras-national-seashore": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-23T08:02:16.478582+00:00",
-      "errors": []
+      "lastChecked": "2026-12-04T21:05:28.716844+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "cape-lookout-national-seashore": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-11-23T08:02:33.421846+00:00",
+      "lastChecked": "2026-12-04T21:05:51.016821+00:00",
       "errors": []
     },
     "cumberland-island-national-seashore": {
       "accepted": 2,
       "candidates": 3,
-      "lastChecked": "2026-11-23T08:02:44.771427+00:00",
+      "lastChecked": "2026-12-04T21:06:12.237650+00:00",
       "errors": []
     },
     "fire-island-national-seashore": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-11-23T08:03:01.263729+00:00",
-      "errors": []
+      "lastChecked": "2026-12-04T21:06:42.240102+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "gulf-islands-national-seashore": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-23T08:03:19.431727+00:00",
-      "errors": []
+      "lastChecked": "2026-12-04T21:07:09.237832+00:00",
+      "errors": [
+        "search or source HTTP 502"
+      ]
     },
     "padre-island-national-seashore": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-11-23T13:47:57.585503+00:00",
+      "lastChecked": "2026-12-04T21:07:29.839194+00:00",
       "errors": []
     },
     "point-reyes-national-seashore": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-11-23T13:48:13.693260+00:00",
+      "lastChecked": "2026-12-04T21:07:40.885975+00:00",
       "errors": []
     },
     "catoctin-mountain-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-11-23T13:48:22.100622+00:00",
+      "lastChecked": "2026-12-04T21:08:06.395647+00:00",
       "errors": []
     },
     "constitution-gardens": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-11-23T13:48:27.415406+00:00",
-      "errors": []
+      "lastChecked": "2026-12-04T21:08:17.097623+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "fort-washington-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-11-23T13:48:40.580625+00:00",
-      "errors": []
+      "lastChecked": "2026-12-04T21:08:27.703705+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "greenbelt-park": {
       "accepted": 0,
