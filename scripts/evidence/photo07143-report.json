@@ -3,7 +3,7 @@
     "wilson-s-creek-national-battlefield": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-24T01:44:27.052203+00:00",
+      "lastChecked": "2026-12-06T07:54:22.315822+00:00",
       "errors": [
         "search failed: The read operation timed out"
       ]
@@ -11,67 +11,73 @@
     "manassas-national-battlefield-park": {
       "accepted": 1,
       "candidates": 7,
-      "lastChecked": "2026-11-24T01:44:39.442476+00:00",
-      "errors": []
+      "lastChecked": "2026-12-06T07:54:58.006901+00:00",
+      "errors": [
+        "search failed: The read operation timed out"
+      ]
     },
     "richmond-national-battlefield-park": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-11-24T01:44:51.403711+00:00",
-      "errors": []
+      "lastChecked": "2026-12-06T07:55:33.716564+00:00",
+      "errors": [
+        "search failed: The read operation timed out"
+      ]
     },
     "river-raisin-national-battlefield-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-24T01:44:59.751603+00:00",
-      "errors": []
+      "lastChecked": "2026-12-06T07:56:09.379158+00:00",
+      "errors": [
+        "search failed: The read operation timed out"
+      ]
     },
     "brices-cross-roads-national-battlefield-site": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-11-24T01:45:09.277774+00:00",
+      "lastChecked": "2026-12-06T07:56:29.256591+00:00",
       "errors": []
     },
     "chickamauga-and-chattanooga-national-military-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-24T01:45:16.840313+00:00",
+      "lastChecked": "2026-12-06T07:56:41.388132+00:00",
       "errors": []
     },
     "fredericksburg-and-spotsylvania-county-battlefields-memorial-national-13ec65bc": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-24T01:45:28.261011+00:00",
+      "lastChecked": "2026-12-06T07:56:53.697343+00:00",
       "errors": []
     },
     "gettysburg-national-military-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-24T01:45:37.873943+00:00",
+      "lastChecked": "2026-12-06T07:57:06.098438+00:00",
       "errors": []
     },
     "guilford-courthouse-national-military-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-11-24T01:45:50.104050+00:00",
+      "lastChecked": "2026-12-06T07:57:15.941812+00:00",
       "errors": []
     },
     "horseshoe-bend-national-military-park": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-11-24T01:46:00.460052+00:00",
+      "lastChecked": "2026-12-06T07:57:31.343136+00:00",
       "errors": []
     },
     "kings-mountain-national-military-park": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-11-24T01:46:15.693014+00:00",
+      "lastChecked": "2026-12-06T07:57:52.351923+00:00",
       "errors": []
     },
     "pea-ridge-national-military-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-24T01:46:51.282469+00:00",
+      "lastChecked": "2026-12-06T07:58:28.049250+00:00",
       "errors": [
         "search failed: The read operation timed out"
       ]
@@ -79,19 +85,19 @@
     "shiloh-national-military-park": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-11-24T01:47:01.696759+00:00",
+      "lastChecked": "2026-12-06T07:58:39.862129+00:00",
       "errors": []
     },
     "vicksburg-national-military-park": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-11-24T01:47:16.251889+00:00",
+      "lastChecked": "2026-12-06T07:58:55.766907+00:00",
       "errors": []
     },
     "abraham-lincoln-birthplace-national-historical-park": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-11-24T01:47:31.467107+00:00",
+      "lastChecked": "2026-12-06T07:59:13.247419+00:00",
       "errors": [
         "asset a9fd0b21-0791-ed79-cebc-c25281aec2c4: no verified small image",
         "asset 5bb3bdb2-1dd8-b71c-0792-aee1cd4fed6a: no verified small image",
@@ -101,31 +107,31 @@
     "adams-national-historical-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-24T07:50:17.925013+00:00",
+      "lastChecked": "2026-12-06T07:59:24.096571+00:00",
       "errors": []
     },
     "appomattox-court-house-national-historical-park": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-11-24T07:50:27.286185+00:00",
+      "lastChecked": "2026-12-06T07:59:44.547917+00:00",
       "errors": []
     },
     "blackstone-river-valley-national-historical-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-24T07:50:34.182685+00:00",
+      "lastChecked": "2026-12-06T07:59:53.654276+00:00",
       "errors": []
     },
     "boston-national-historical-park": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-11-24T07:50:43.998771+00:00",
+      "lastChecked": "2026-12-06T08:00:06.724644+00:00",
       "errors": []
     },
     "brown-v-board-of-education-national-historical-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-11-24T07:50:57.012719+00:00",
+      "lastChecked": "2026-12-06T08:00:28.038579+00:00",
       "errors": []
     },
     "cane-river-creole-national-historical-park": {
