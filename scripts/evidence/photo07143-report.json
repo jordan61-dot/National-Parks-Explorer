@@ -878,115 +878,115 @@
     "saugus-iron-works-national-historic-site": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-11-26T17:09:18.729980+00:00",
+      "lastChecked": "2026-12-10T23:14:25.771885+00:00",
       "errors": []
     },
     "springfield-armory-national-historic-site": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-11-26T17:09:25.398833+00:00",
+      "lastChecked": "2026-12-10T23:14:39.744225+00:00",
       "errors": []
     },
     "steamtown-national-historic-site": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-11-26T17:09:35.483309+00:00",
+      "lastChecked": "2026-12-10T23:14:54.837771+00:00",
       "errors": []
     },
     "theodore-roosevelt-birthplace-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-26T17:09:41.890370+00:00",
+      "lastChecked": "2026-12-10T23:15:02.565755+00:00",
       "errors": []
     },
     "theodore-roosevelt-inaugural-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-26T17:09:47.975687+00:00",
+      "lastChecked": "2026-12-10T23:15:12.395060+00:00",
       "errors": []
     },
     "thomas-stone-national-historic-site": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-11-26T17:09:57.670482+00:00",
+      "lastChecked": "2026-12-10T23:15:27.574865+00:00",
       "errors": []
     },
     "tuskegee-airmen-national-historic-site": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-11-26T17:10:03.169757+00:00",
+      "lastChecked": "2026-12-10T23:15:35.919452+00:00",
       "errors": []
     },
     "tuskegee-institute-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-26T17:10:10.103849+00:00",
+      "lastChecked": "2026-12-10T23:15:44.188186+00:00",
       "errors": []
     },
     "ulysses-s-grant-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-26T17:10:16.310851+00:00",
+      "lastChecked": "2026-12-10T23:15:52.387769+00:00",
       "errors": []
     },
     "vanderbilt-mansion-national-historic-site": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-11-26T17:10:27.138652+00:00",
+      "lastChecked": "2026-12-10T23:16:02.125240+00:00",
       "errors": []
     },
     "washita-battlefield-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-26T17:10:34.644935+00:00",
+      "lastChecked": "2026-12-10T23:16:10.860535+00:00",
       "errors": []
     },
     "whitman-mission-national-historic-site": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-11-26T17:10:42.991559+00:00",
+      "lastChecked": "2026-12-10T23:16:22.354845+00:00",
       "errors": []
     },
     "william-howard-taft-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-26T17:10:49.330858+00:00",
+      "lastChecked": "2026-12-10T23:16:31.471392+00:00",
       "errors": []
     },
     "saint-croix-island-international-historic-site": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-11-26T17:10:56.961142+00:00",
+      "lastChecked": "2026-12-10T23:16:41.261527+00:00",
       "errors": []
     },
     "apostle-islands-national-lakeshore": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-11-26T17:11:05.155450+00:00",
+      "lastChecked": "2026-12-10T23:16:53.400676+00:00",
       "errors": []
     },
     "pictured-rocks-national-lakeshore": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-11-27T01:50:35.880310+00:00",
+      "lastChecked": "2026-12-10T23:17:09.111284+00:00",
       "errors": []
     },
     "sleeping-bear-dunes-national-lakeshore": {
       "accepted": 0,
       "candidates": 7,
-      "lastChecked": "2026-11-27T01:50:50.990401+00:00",
+      "lastChecked": "2026-12-10T23:17:28.176612+00:00",
       "errors": []
     },
     "arkansas-post-national-memorial": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-27T01:50:57.458914+00:00",
+      "lastChecked": "2026-12-10T23:17:45.509180+00:00",
       "errors": []
     },
     "arlington-house-the-robert-e-lee-memorial": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-11-27T01:51:04.722258+00:00",
+      "lastChecked": "2026-12-10T23:17:57.690451+00:00",
       "errors": [
         "asset cf5fbb50-a4c5-4b68-8718-c89364520e2b: untrusted asset URL"
       ]
@@ -994,7 +994,7 @@
     "chamizal-national-memorial": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-11-27T01:51:09.667066+00:00",
+      "lastChecked": "2026-12-10T23:18:03.819668+00:00",
       "errors": []
     },
     "coronado-national-memorial": {
