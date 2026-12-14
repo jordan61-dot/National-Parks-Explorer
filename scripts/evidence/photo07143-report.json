@@ -1365,123 +1365,137 @@
     "emmett-till-and-mamie-till-mobley-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-28T15:44:24.440178+00:00",
-      "errors": []
+      "lastChecked": "2026-12-14T14:36:43.235957+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "florissant-fossil-beds-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-28T15:44:40.208975+00:00",
-      "errors": []
+      "lastChecked": "2026-12-14T14:37:08.786753+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "fort-frederica-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-28T15:44:51.533749+00:00",
+      "lastChecked": "2026-12-14T14:37:22.291744+00:00",
       "errors": []
     },
     "fort-matanzas-national-monument": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-11-28T15:45:09.007110+00:00",
+      "lastChecked": "2026-12-14T14:37:30.897647+00:00",
       "errors": []
     },
     "fort-mchenry-national-monument-and-historic-shrine": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-28T15:45:22.301144+00:00",
+      "lastChecked": "2026-12-14T14:37:40.090452+00:00",
       "errors": []
     },
     "fort-monroe-national-monument": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-11-28T15:45:35.302896+00:00",
+      "lastChecked": "2026-12-14T14:37:46.188435+00:00",
       "errors": []
     },
     "fort-pulaski-national-monument": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-11-28T15:45:44.690322+00:00",
+      "lastChecked": "2026-12-14T14:37:52.796870+00:00",
       "errors": []
     },
     "fort-stanwix-national-monument": {
       "accepted": 0,
       "candidates": 7,
-      "lastChecked": "2026-11-28T15:45:53.844412+00:00",
+      "lastChecked": "2026-12-14T14:37:59.063288+00:00",
       "errors": []
     },
     "fort-union-national-monument": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-11-28T15:46:13.739044+00:00",
+      "lastChecked": "2026-12-14T14:38:12.280773+00:00",
       "errors": []
     },
     "fossil-butte-national-monument": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-11-28T15:46:25.407061+00:00",
+      "lastChecked": "2026-12-14T14:38:20.791770+00:00",
       "errors": []
     },
     "frances-perkins-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-28T15:46:27.461448+00:00",
+      "lastChecked": "2026-12-14T14:38:30.583336+00:00",
       "errors": []
     },
     "freedom-riders-national-monument": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-11-28T15:46:36.229586+00:00",
+      "lastChecked": "2026-12-14T14:38:46.019135+00:00",
       "errors": []
     },
     "george-washington-birthplace-national-monument": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-11-28T15:46:49.003192+00:00",
-      "errors": []
+      "lastChecked": "2026-12-14T14:38:56.680026+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "george-washington-carver-national-monument": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-11-28T15:47:02.268846+00:00",
-      "errors": []
+      "lastChecked": "2026-12-14T14:39:07.279362+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "gila-cliff-dwellings-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-28T15:47:14.737331+00:00",
-      "errors": []
+      "lastChecked": "2026-12-14T14:39:17.932698+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "governors-island-national-monument": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-11-28T23:48:47.610600+00:00",
+      "lastChecked": "2026-12-14T14:39:40.199397+00:00",
       "errors": []
     },
     "grand-portage-national-monument": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-11-28T23:48:57.561831+00:00",
-      "errors": []
+      "lastChecked": "2026-12-14T14:40:00.532903+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "hagerman-fossil-beds-national-monument": {
       "accepted": 0,
       "candidates": 6,
-      "lastChecked": "2026-11-28T23:49:06.377051+00:00",
+      "lastChecked": "2026-12-14T14:40:11.135066+00:00",
       "errors": [
-        "asset cab0759e-1dd8-b71b-0b77-a5ec54290734: duplicate image content"
+        "search or source HTTP 504"
       ]
     },
     "hohokam-pima-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-28T23:49:11.183262+00:00",
-      "errors": []
+      "lastChecked": "2026-12-14T14:40:21.741127+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "hovenweep-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-28T23:49:17.112468+00:00",
+      "lastChecked": "2026-12-14T14:40:36.718690+00:00",
       "errors": []
     },
     "jewel-cave-national-monument": {
