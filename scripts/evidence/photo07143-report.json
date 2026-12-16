@@ -1743,121 +1743,129 @@
     "black-canyon-of-the-gunnison-national-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-29T20:46:44.225619+00:00",
+      "lastChecked": "2026-12-16T21:16:29.429314+00:00",
       "errors": []
     },
     "bryce-canyon-national-park": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-11-29T20:46:57.366367+00:00",
+      "lastChecked": "2026-12-16T21:16:51.934328+00:00",
       "errors": []
     },
     "canyonlands-national-park": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-11-29T20:47:09.367651+00:00",
+      "lastChecked": "2026-12-16T21:17:11.320348+00:00",
       "errors": []
     },
     "capitol-reef-national-park": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-11-29T20:47:23.345747+00:00",
+      "lastChecked": "2026-12-16T21:18:03.239770+00:00",
       "errors": []
     },
     "carlsbad-caverns-national-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-11-29T20:47:31.648831+00:00",
+      "lastChecked": "2026-12-16T21:18:16.222221+00:00",
       "errors": []
     },
     "channel-islands-national-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-29T20:47:46.047647+00:00",
+      "lastChecked": "2026-12-16T21:19:15.361133+00:00",
       "errors": []
     },
     "chiricahua-national-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-29T20:47:54.639320+00:00",
+      "lastChecked": "2026-12-16T21:19:27.690725+00:00",
       "errors": []
     },
     "congaree-national-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-11-29T20:48:02.827980+00:00",
+      "lastChecked": "2026-12-16T21:19:40.629781+00:00",
       "errors": []
     },
     "crater-lake-national-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-29T20:48:23.585061+00:00",
-      "errors": []
+      "lastChecked": "2026-12-16T21:21:08.980367+00:00",
+      "errors": [
+        "search failed: The read operation timed out"
+      ]
     },
     "cuyahoga-valley-national-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-11-29T20:48:42.229911+00:00",
-      "errors": []
+      "lastChecked": "2026-12-16T21:21:44.494606+00:00",
+      "errors": [
+        "search failed: The read operation timed out"
+      ]
     },
     "death-valley-national-park": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-11-29T20:49:00.370859+00:00",
+      "lastChecked": "2026-12-16T21:22:24.645553+00:00",
       "errors": []
     },
     "denali-national-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-29T20:49:12.688730+00:00",
+      "lastChecked": "2026-12-16T21:22:56.833785+00:00",
       "errors": []
     },
     "dry-tortugas-national-park": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-11-29T20:49:23.450718+00:00",
+      "lastChecked": "2026-12-16T21:23:12.714925+00:00",
       "errors": []
     },
     "everglades-national-park": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-11-29T20:49:38.584525+00:00",
+      "lastChecked": "2026-12-16T21:23:44.109986+00:00",
       "errors": []
     },
     "gates-of-the-arctic-national-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-29T20:49:53.679543+00:00",
+      "lastChecked": "2026-12-16T21:25:12.496129+00:00",
       "errors": []
     },
     "gateway-arch-national-park": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-11-30T08:45:55.046869+00:00",
-      "errors": []
+      "lastChecked": "2026-12-16T21:25:48.081825+00:00",
+      "errors": [
+        "search failed: The read operation timed out"
+      ]
     },
     "glacier-bay-national-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-11-30T08:46:10.248640+00:00",
-      "errors": []
+      "lastChecked": "2026-12-16T21:26:23.596208+00:00",
+      "errors": [
+        "search failed: The read operation timed out"
+      ]
     },
     "glacier-national-park": {
       "accepted": 0,
       "candidates": 7,
-      "lastChecked": "2026-11-30T08:46:20.073510+00:00",
+      "lastChecked": "2026-12-16T21:27:43.026047+00:00",
       "errors": []
     },
     "grand-canyon-national-park": {
       "accepted": 2,
       "candidates": 6,
-      "lastChecked": "2026-11-30T08:46:32.049884+00:00",
+      "lastChecked": "2026-12-16T21:28:17.544129+00:00",
       "errors": []
     },
     "grand-teton-national-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-11-30T08:46:44.371249+00:00",
+      "lastChecked": "2026-12-16T21:28:50.656374+00:00",
       "errors": []
     },
     "great-basin-national-park": {
