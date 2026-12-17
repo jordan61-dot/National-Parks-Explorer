@@ -2111,97 +2111,97 @@
     "george-washington-memorial-parkway": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-02T03:12:41.579110+00:00",
+      "lastChecked": "2026-12-17T22:19:23.967055+00:00",
       "errors": []
     },
     "john-d-rockefeller": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-02T03:12:49.835113+00:00",
+      "lastChecked": "2026-12-17T22:19:30.211862+00:00",
       "errors": []
     },
     "natchez-trace-parkway": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-02T03:12:59.355689+00:00",
+      "lastChecked": "2026-12-17T22:19:38.099218+00:00",
       "errors": []
     },
     "aniakchak-national-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-02T03:13:28.107812+00:00",
+      "lastChecked": "2026-12-17T22:19:47.032357+00:00",
       "errors": []
     },
     "bering-land-bridge-national-preserve": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-12-02T03:14:18.932841+00:00",
+      "lastChecked": "2026-12-17T22:20:01.587410+00:00",
       "errors": []
     },
     "big-cypress-national-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-02T03:14:40.091807+00:00",
+      "lastChecked": "2026-12-17T22:20:11.030878+00:00",
       "errors": []
     },
     "big-thicket-national-preserve": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-02T03:14:47.986946+00:00",
+      "lastChecked": "2026-12-17T22:20:17.505132+00:00",
       "errors": []
     },
     "craters-of-the-moon-national-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-02T03:14:59.793971+00:00",
+      "lastChecked": "2026-12-17T22:20:28.855646+00:00",
       "errors": []
     },
     "denali-national-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-02T03:15:12.575969+00:00",
+      "lastChecked": "2026-12-17T22:20:38.336671+00:00",
       "errors": []
     },
     "gates-of-the-arctic-national-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-02T03:15:25.455204+00:00",
+      "lastChecked": "2026-12-17T22:20:50.076460+00:00",
       "errors": []
     },
     "glacier-bay-national-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-02T03:15:38.293807+00:00",
+      "lastChecked": "2026-12-17T22:21:13.468116+00:00",
       "errors": []
     },
     "great-sand-dunes-national-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-02T03:15:51.884025+00:00",
+      "lastChecked": "2026-12-17T22:21:44.665136+00:00",
       "errors": []
     },
     "katmai-national-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-02T03:15:59.800943+00:00",
+      "lastChecked": "2026-12-17T22:21:51.773580+00:00",
       "errors": []
     },
     "lake-clark-national-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-02T03:16:11.317625+00:00",
+      "lastChecked": "2026-12-17T22:22:02.340183+00:00",
       "errors": []
     },
     "little-river-canyon-national-preserve": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-12-02T03:16:24.007283+00:00",
+      "lastChecked": "2026-12-17T22:22:13.726552+00:00",
       "errors": []
     },
     "mojave-national-preserve": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-12-03T07:56:14.841587+00:00",
+      "lastChecked": "2026-12-17T22:22:25.076073+00:00",
       "errors": [
         "asset e5e106fb-9588-4f77-af8a-af059096564a: no verified small image"
       ]
@@ -2209,25 +2209,25 @@
     "noatak-national-preserve": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-12-03T07:56:22.616999+00:00",
+      "lastChecked": "2026-12-17T22:22:30.604868+00:00",
       "errors": []
     },
     "tallgrass-prairie-national-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-03T07:56:53.293929+00:00",
+      "lastChecked": "2026-12-17T22:22:51.429808+00:00",
       "errors": []
     },
     "timucuan-ecological-and-historic-preserve": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-03T07:56:59.887020+00:00",
+      "lastChecked": "2026-12-17T22:22:56.767421+00:00",
       "errors": []
     },
     "valles-caldera-national-preserve": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-12-03T07:57:14.220905+00:00",
+      "lastChecked": "2026-12-17T22:23:03.238948+00:00",
       "errors": []
     },
     "wrangell-st-elias-national-preserve": {
