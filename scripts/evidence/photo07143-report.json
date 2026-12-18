@@ -2355,125 +2355,121 @@
     "santa-monica-mountains-national-recreation-area": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-04T08:06:30.584100+00:00",
+      "lastChecked": "2026-12-18T22:14:23.422122+00:00",
       "errors": []
     },
     "whiskeytown-shasta-trinity-national-recreation-area": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-04T08:06:42.396341+00:00",
+      "lastChecked": "2026-12-18T22:14:32.106574+00:00",
       "errors": []
     },
     "big-south-fork-national-river-and-recreation-area": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-04T08:07:03.970036+00:00",
+      "lastChecked": "2026-12-18T22:15:00.988553+00:00",
       "errors": []
     },
     "buffalo-national-river": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-12-04T08:07:18.829779+00:00",
+      "lastChecked": "2026-12-18T22:15:13.051357+00:00",
       "errors": []
     },
     "mississippi-national-river-and-recreation-areas": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-04T08:07:35.067118+00:00",
+      "lastChecked": "2026-12-18T22:15:27.920087+00:00",
       "errors": []
     },
     "ozark-national-scenic-riverways": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-04T08:07:43.667697+00:00",
+      "lastChecked": "2026-12-18T22:15:41.120904+00:00",
       "errors": []
     },
     "alagnak-wild-river": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-04T08:07:48.482811+00:00",
+      "lastChecked": "2026-12-18T22:15:50.113866+00:00",
       "errors": []
     },
     "bluestone-national-scenic-river": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-04T08:07:55.461230+00:00",
+      "lastChecked": "2026-12-18T22:16:15.216462+00:00",
       "errors": []
     },
     "middle-delaware-national-scenic-river": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-04T08:08:03.925829+00:00",
+      "lastChecked": "2026-12-18T22:16:29.553069+00:00",
       "errors": []
     },
     "great-egg-harbor-national-scenic-and-recreational-river": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-04T08:08:23.378675+00:00",
+      "lastChecked": "2026-12-18T22:16:46.951445+00:00",
       "errors": []
     },
     "missouri-national-recreational-river": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-04T08:08:28.639423+00:00",
+      "lastChecked": "2026-12-18T22:16:52.850335+00:00",
       "errors": []
     },
     "niobrara-national-scenic-river": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-04T08:08:36.497586+00:00",
+      "lastChecked": "2026-12-18T22:16:57.614522+00:00",
       "errors": []
     },
     "obed-wild-and-scenic-river": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-04T08:08:42.491739+00:00",
+      "lastChecked": "2026-12-18T22:17:05.561046+00:00",
       "errors": []
     },
     "rio-grande-wild-and-scenic-river": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-04T08:08:49.165056+00:00",
+      "lastChecked": "2026-12-18T22:17:11.745582+00:00",
       "errors": []
     },
     "saint-croix-national-scenic-riverway": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-04T08:08:58.593489+00:00",
+      "lastChecked": "2026-12-18T22:17:22.730273+00:00",
       "errors": []
     },
     "upper-delaware-scenic-and-recreational-river": {
       "accepted": 0,
       "candidates": 6,
-      "lastChecked": "2026-12-04T21:02:24.101523+00:00",
+      "lastChecked": "2026-12-18T22:17:31.250066+00:00",
       "errors": []
     },
     "appalachian-national-scenic-trail": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-04T21:02:37.615669+00:00",
+      "lastChecked": "2026-12-18T22:17:39.590832+00:00",
       "errors": []
     },
     "ice-age-national-scenic-trail": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-04T21:03:14.994081+00:00",
-      "errors": [
-        "search or source HTTP 504"
-      ]
+      "lastChecked": "2026-12-18T22:17:52.267839+00:00",
+      "errors": []
     },
     "natchez-trace-national-scenic-trail": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-04T21:03:25.590300+00:00",
-      "errors": [
-        "search or source HTTP 504"
-      ]
+      "lastChecked": "2026-12-18T22:18:12.729241+00:00",
+      "errors": []
     },
     "new-england-national-scenic-trail": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-04T21:03:56.487934+00:00",
+      "lastChecked": "2026-12-18T22:18:19.351322+00:00",
       "errors": []
     },
     "north-country-national-scenic-trail": {
