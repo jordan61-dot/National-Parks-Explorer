@@ -3,7 +3,7 @@
     "wilson-s-creek-national-battlefield": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-06T07:54:22.315822+00:00",
+      "lastChecked": "2026-12-20T12:44:03.408015+00:00",
       "errors": [
         "search failed: The read operation timed out"
       ]
@@ -11,31 +11,25 @@
     "manassas-national-battlefield-park": {
       "accepted": 1,
       "candidates": 7,
-      "lastChecked": "2026-12-06T07:54:58.006901+00:00",
-      "errors": [
-        "search failed: The read operation timed out"
-      ]
+      "lastChecked": "2026-12-20T12:44:13.668404+00:00",
+      "errors": []
     },
     "richmond-national-battlefield-park": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-12-06T07:55:33.716564+00:00",
-      "errors": [
-        "search failed: The read operation timed out"
-      ]
+      "lastChecked": "2026-12-20T12:44:29.325336+00:00",
+      "errors": []
     },
     "river-raisin-national-battlefield-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-06T07:56:09.379158+00:00",
-      "errors": [
-        "search failed: The read operation timed out"
-      ]
+      "lastChecked": "2026-12-20T12:44:42.760823+00:00",
+      "errors": []
     },
     "brices-cross-roads-national-battlefield-site": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-06T07:56:29.256591+00:00",
+      "lastChecked": "2026-12-20T12:45:00.036284+00:00",
       "errors": []
     },
     "chickamauga-and-chattanooga-national-military-park": {
@@ -2719,91 +2713,91 @@
     "jamestown-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T20:44:48.996502+00:00",
+      "lastChecked": "2026-12-20T12:41:49.116572+00:00",
       "errors": []
     },
     "john-philip-sousa-middle-school": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T20:44:53.095680+00:00",
+      "lastChecked": "2026-12-20T12:41:51.226148+00:00",
       "errors": []
     },
     "kate-mullany-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T20:44:55.622567+00:00",
+      "lastChecked": "2026-12-20T12:41:53.106569+00:00",
       "errors": []
     },
     "kettle-creek-battlefield": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T20:45:01.037538+00:00",
+      "lastChecked": "2026-12-20T12:42:00.116843+00:00",
       "errors": []
     },
     "lower-east-side-tenement-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T20:45:15.958905+00:00",
+      "lastChecked": "2026-12-20T12:42:20.088344+00:00",
       "errors": []
     },
     "natural-bridge-state-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T20:45:35.240802+00:00",
+      "lastChecked": "2026-12-20T12:42:37.051358+00:00",
       "errors": []
     },
     "oklahoma-city-national-memorial": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T20:45:42.753627+00:00",
+      "lastChecked": "2026-12-20T12:42:44.522589+00:00",
       "errors": []
     },
     "parkers-crossroads-battlefield": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T20:45:48.678506+00:00",
+      "lastChecked": "2026-12-20T12:42:50.736350+00:00",
       "errors": []
     },
     "pinelands-national-reserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T20:45:54.001386+00:00",
+      "lastChecked": "2026-12-20T12:42:57.779616+00:00",
       "errors": []
     },
     "red-hill-patrick-henry-national-memorial": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T20:45:57.242405+00:00",
+      "lastChecked": "2026-12-20T12:43:01.627181+00:00",
       "errors": []
     },
     "robert-russa-moton-museum": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T20:46:00.448291+00:00",
+      "lastChecked": "2026-12-20T12:43:03.287944+00:00",
       "errors": []
     },
     "roosevelt-campobello-international-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-05T20:46:05.873262+00:00",
+      "lastChecked": "2026-12-20T12:43:11.532089+00:00",
       "errors": []
     },
     "thomas-cole-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T20:46:12.513042+00:00",
+      "lastChecked": "2026-12-20T12:43:18.360024+00:00",
       "errors": []
     },
     "touro-synagogue-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T20:46:18.727840+00:00",
+      "lastChecked": "2026-12-20T12:43:24.767152+00:00",
       "errors": []
     },
     "wing-luke-museum-of-the-asian-pacific-american-experience": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T20:46:26.085400+00:00",
+      "lastChecked": "2026-12-20T12:43:27.779607+00:00",
       "errors": []
     }
   }
