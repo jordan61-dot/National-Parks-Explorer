@@ -2595,121 +2595,125 @@
     "rock-creek-park": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-05T08:09:32.355586+00:00",
+      "lastChecked": "2026-12-20T05:24:20.553331+00:00",
       "errors": []
     },
     "the-white-house-and-president-s-park": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-12-05T08:09:51.850453+00:00",
+      "lastChecked": "2026-12-20T05:24:39.858051+00:00",
       "errors": []
     },
     "wolf-trap-national-park-for-the-performing-arts": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-05T08:10:16.513228+00:00",
+      "lastChecked": "2026-12-20T05:24:54.899357+00:00",
       "errors": []
     },
     "aleutian-world-war-ii-national-historic-area": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T08:10:58.077512+00:00",
+      "lastChecked": "2026-12-20T05:25:11.162199+00:00",
       "errors": []
     },
     "american-memorial-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T08:11:13.962390+00:00",
+      "lastChecked": "2026-12-20T05:25:34.403376+00:00",
       "errors": []
     },
     "benjamin-franklin-national-memorial": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T08:11:28.496194+00:00",
+      "lastChecked": "2026-12-20T05:26:04.429699+00:00",
       "errors": []
     },
     "chicago-portage-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T08:11:41.981599+00:00",
+      "lastChecked": "2026-12-20T05:26:25.285929+00:00",
       "errors": []
     },
     "chimney-rock-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T08:11:53.188121+00:00",
+      "lastChecked": "2026-12-20T05:26:47.178121+00:00",
       "errors": []
     },
     "claymont-community-center": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T08:12:04.579178+00:00",
+      "lastChecked": "2026-12-20T05:27:01.922172+00:00",
       "errors": []
     },
     "eutaw-springs-battlefield": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T08:12:06.391635+00:00",
+      "lastChecked": "2026-12-20T05:27:09.219660+00:00",
       "errors": []
     },
     "fallen-timbers-battlefield-and-fort-miamis-national-historic-site": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-05T08:12:54.640682+00:00",
+      "lastChecked": "2026-12-20T05:27:34.323565+00:00",
       "errors": []
     },
     "father-marquette-national-memorial": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-05T08:13:09.511327+00:00",
+      "lastChecked": "2026-12-20T05:27:51.799076+00:00",
       "errors": []
     },
     "gloria-dei-old-swedes-church-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T08:13:24.259262+00:00",
+      "lastChecked": "2026-12-20T05:28:19.193113+00:00",
       "errors": []
     },
     "green-springs-national-historic-landmark-district": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T08:13:43.569098+00:00",
-      "errors": []
+      "lastChecked": "2026-12-20T05:29:19.777773+00:00",
+      "errors": [
+        "search failed: The read operation timed out"
+      ]
     },
     "historic-camden-revolutionary-war-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T08:13:45.875403+00:00",
-      "errors": []
+      "lastChecked": "2026-12-20T05:29:55.510691+00:00",
+      "errors": [
+        "search failed: The read operation timed out"
+      ]
     },
     "hockessin-colored-school-107": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T20:44:12.627671+00:00",
+      "lastChecked": "2026-12-20T05:30:24.991662+00:00",
       "errors": []
     },
     "howard-high-school-of-technology": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T20:44:14.638896+00:00",
+      "lastChecked": "2026-12-20T05:30:34.130859+00:00",
       "errors": []
     },
     "ice-age-national-scientific-reserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T20:44:25.126455+00:00",
+      "lastChecked": "2026-12-20T05:30:54.336273+00:00",
       "errors": []
     },
     "international-peace-garden": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T20:44:34.087746+00:00",
+      "lastChecked": "2026-12-20T05:31:10.988098+00:00",
       "errors": []
     },
     "inupiat-heritage-center": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-05T20:44:41.601666+00:00",
+      "lastChecked": "2026-12-20T05:31:13.383973+00:00",
       "errors": []
     },
     "jamestown-national-historic-site": {
