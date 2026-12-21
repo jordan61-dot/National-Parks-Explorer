@@ -35,43 +35,43 @@
     "chickamauga-and-chattanooga-national-military-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-06T07:56:41.388132+00:00",
+      "lastChecked": "2026-12-21T05:57:34.215423+00:00",
       "errors": []
     },
     "fredericksburg-and-spotsylvania-county-battlefields-memorial-national-13ec65bc": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-06T07:56:53.697343+00:00",
+      "lastChecked": "2026-12-21T05:58:03.491192+00:00",
       "errors": []
     },
     "gettysburg-national-military-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-06T07:57:06.098438+00:00",
+      "lastChecked": "2026-12-21T05:58:19.456391+00:00",
       "errors": []
     },
     "guilford-courthouse-national-military-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-06T07:57:15.941812+00:00",
+      "lastChecked": "2026-12-21T05:58:31.649342+00:00",
       "errors": []
     },
     "horseshoe-bend-national-military-park": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-12-06T07:57:31.343136+00:00",
+      "lastChecked": "2026-12-21T05:59:01.888279+00:00",
       "errors": []
     },
     "kings-mountain-national-military-park": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-06T07:57:52.351923+00:00",
+      "lastChecked": "2026-12-21T05:59:21.865518+00:00",
       "errors": []
     },
     "pea-ridge-national-military-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-06T07:58:28.049250+00:00",
+      "lastChecked": "2026-12-21T05:59:57.469491+00:00",
       "errors": [
         "search failed: The read operation timed out"
       ]
@@ -79,19 +79,19 @@
     "shiloh-national-military-park": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-06T07:58:39.862129+00:00",
+      "lastChecked": "2026-12-21T06:00:09.052974+00:00",
       "errors": []
     },
     "vicksburg-national-military-park": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-12-06T07:58:55.766907+00:00",
+      "lastChecked": "2026-12-21T06:00:27.181821+00:00",
       "errors": []
     },
     "abraham-lincoln-birthplace-national-historical-park": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-12-06T07:59:13.247419+00:00",
+      "lastChecked": "2026-12-21T06:00:44.063387+00:00",
       "errors": [
         "asset a9fd0b21-0791-ed79-cebc-c25281aec2c4: no verified small image",
         "asset 5bb3bdb2-1dd8-b71c-0792-aee1cd4fed6a: no verified small image",
@@ -101,61 +101,61 @@
     "adams-national-historical-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-06T07:59:24.096571+00:00",
+      "lastChecked": "2026-12-21T06:01:00.448980+00:00",
       "errors": []
     },
     "appomattox-court-house-national-historical-park": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-06T07:59:44.547917+00:00",
+      "lastChecked": "2026-12-21T06:01:13.857656+00:00",
       "errors": []
     },
     "blackstone-river-valley-national-historical-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-06T07:59:53.654276+00:00",
+      "lastChecked": "2026-12-21T06:01:24.377471+00:00",
       "errors": []
     },
     "boston-national-historical-park": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-12-06T08:00:06.724644+00:00",
+      "lastChecked": "2026-12-21T06:01:36.307524+00:00",
       "errors": []
     },
     "brown-v-board-of-education-national-historical-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-06T08:00:28.038579+00:00",
+      "lastChecked": "2026-12-21T06:02:01.606012+00:00",
       "errors": []
     },
     "cane-river-creole-national-historical-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-06T20:45:39.685566+00:00",
+      "lastChecked": "2026-12-21T06:02:35.868243+00:00",
       "errors": []
     },
     "cedar-creek-and-belle-grove-national-historical-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-06T20:46:15.124458+00:00",
+      "lastChecked": "2026-12-21T06:02:50.401559+00:00",
       "errors": []
     },
     "chaco-culture-national-historical-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-06T20:46:26.150228+00:00",
+      "lastChecked": "2026-12-21T06:03:00.180311+00:00",
       "errors": []
     },
     "chesapeake-and-ohio-canal-national-historical-park": {
       "accepted": 0,
       "candidates": 6,
-      "lastChecked": "2026-12-06T20:47:03.619614+00:00",
+      "lastChecked": "2026-12-21T06:03:23.240259+00:00",
       "errors": []
     },
     "colonial-national-historical-park": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-12-06T20:47:42.818238+00:00",
+      "lastChecked": "2026-12-21T06:03:34.680189+00:00",
       "errors": []
     },
     "cumberland-gap-national-historical-park": {
