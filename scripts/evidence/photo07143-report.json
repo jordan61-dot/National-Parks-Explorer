@@ -161,122 +161,126 @@
     "cumberland-gap-national-historical-park": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-12-06T20:48:10.636151+00:00",
+      "lastChecked": "2026-12-21T15:52:49.442566+00:00",
       "errors": []
     },
     "dayton-aviation-heritage-national-historical-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-06T20:48:28.338819+00:00",
+      "lastChecked": "2026-12-21T15:52:59.245002+00:00",
       "errors": []
     },
     "first-state-national-historical-park": {
       "accepted": 0,
       "candidates": 6,
-      "lastChecked": "2026-12-06T20:49:09.831001+00:00",
+      "lastChecked": "2026-12-21T15:53:31.361430+00:00",
       "errors": []
     },
     "fort-sumter-and-fort-moultrie-national-historical-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-06T20:49:28.404200+00:00",
+      "lastChecked": "2026-12-21T15:53:58.540442+00:00",
       "errors": []
     },
     "george-rogers-clark-national-historical-park": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-12-06T20:49:50.921028+00:00",
+      "lastChecked": "2026-12-21T15:54:13.425070+00:00",
       "errors": []
     },
     "golden-spike-national-historical-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-06T20:50:13.007569+00:00",
+      "lastChecked": "2026-12-21T15:54:20.182365+00:00",
       "errors": []
     },
     "harpers-ferry-national-historical-park": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-06T20:51:01.686039+00:00",
+      "lastChecked": "2026-12-21T15:54:35.655295+00:00",
       "errors": []
     },
     "harriet-tubman-national-historical-park": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-06T20:51:12.757032+00:00",
+      "lastChecked": "2026-12-21T15:54:40.750245+00:00",
       "errors": []
     },
     "harriet-tubman-underground-railroad-national-historical-park": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-06T20:51:36.205161+00:00",
+      "lastChecked": "2026-12-21T15:54:48.394744+00:00",
       "errors": []
     },
     "homestead-national-historical-park": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-06T20:51:56.953562+00:00",
+      "lastChecked": "2026-12-21T15:54:56.757888+00:00",
       "errors": []
     },
     "hopewell-culture-national-historical-park": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-06T20:52:14.815450+00:00",
+      "lastChecked": "2026-12-21T15:55:06.733250+00:00",
       "errors": []
     },
     "independence-national-historical-park": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-06T20:52:35.643746+00:00",
+      "lastChecked": "2026-12-21T15:55:20.610808+00:00",
       "errors": []
     },
     "jean-lafitte-national-historical-park-and-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-06T20:53:24.941491+00:00",
-      "errors": []
+      "lastChecked": "2026-12-21T15:55:31.126610+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "jimmy-carter-national-historical-park": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-06T20:53:40.737717+00:00",
+      "lastChecked": "2026-12-21T15:56:00.980738+00:00",
       "errors": []
     },
     "kalaupapa-national-historical-park": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-12-06T20:54:02.019003+00:00",
+      "lastChecked": "2026-12-21T15:56:08.864039+00:00",
       "errors": []
     },
     "kaloko-honokohau-national-historical-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-07T08:40:32.081778+00:00",
+      "lastChecked": "2026-12-21T15:56:10.698070+00:00",
       "errors": []
     },
     "klondike-gold-rush-national-historical-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-07T08:40:43.063927+00:00",
+      "lastChecked": "2026-12-21T15:56:37.116154+00:00",
       "errors": []
     },
     "lewis-and-clark-national-historical-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-07T08:40:54.067545+00:00",
+      "lastChecked": "2026-12-21T15:56:55.029711+00:00",
       "errors": []
     },
     "lowell-national-historical-park": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-07T08:41:03.373201+00:00",
+      "lastChecked": "2026-12-21T15:57:09.668113+00:00",
       "errors": []
     },
     "lyndon-b-johnson-national-historical-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-07T08:41:11.706644+00:00",
-      "errors": []
+      "lastChecked": "2026-12-21T15:57:22.458647+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "keweenaw-national-historical-park": {
       "accepted": 0,
