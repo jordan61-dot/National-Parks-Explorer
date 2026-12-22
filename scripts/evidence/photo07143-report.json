@@ -405,121 +405,139 @@
     "san-francisco-maritime-national-historical-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-08T02:25:00.273820+00:00",
+      "lastChecked": "2026-12-22T14:26:08.725342+00:00",
       "errors": []
     },
     "san-juan-island-national-historical-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-08T02:25:26.881839+00:00",
-      "errors": []
+      "lastChecked": "2026-12-22T14:26:19.250108+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "saratoga-national-historical-park": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-12-08T02:25:38.152132+00:00",
+      "lastChecked": "2026-12-22T14:26:35.545000+00:00",
       "errors": []
     },
     "saint-gaudens-national-historical-park": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-12-08T02:25:47.623560+00:00",
+      "lastChecked": "2026-12-22T14:26:43.899158+00:00",
       "errors": []
     },
     "salem-maritime-national-historical-park": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-08T02:25:56.403102+00:00",
+      "lastChecked": "2026-12-22T14:27:01.532873+00:00",
       "errors": []
     },
     "ste-genevieve-national-historical-park": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-08T02:26:04.561759+00:00",
-      "errors": []
+      "lastChecked": "2026-12-22T14:27:12.049691+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "sitka-national-historical-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-08T02:26:17.417242+00:00",
-      "errors": []
+      "lastChecked": "2026-12-22T14:27:22.567753+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "thomas-edison-national-historical-park": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-08T02:26:40.985864+00:00",
-      "errors": []
+      "lastChecked": "2026-12-22T14:27:33.089550+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "tumacacori-national-historical-park": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-08T02:27:11.613921+00:00",
+      "lastChecked": "2026-12-22T14:27:50.909216+00:00",
       "errors": []
     },
     "valley-forge-national-historical-park": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-08T02:27:30.070504+00:00",
-      "errors": []
+      "lastChecked": "2026-12-22T14:28:08.222181+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "war-in-the-pacific-national-historical-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-08T02:27:44.948585+00:00",
-      "errors": []
+      "lastChecked": "2026-12-22T14:28:18.739555+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "weir-farm-national-historical-park": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-12-08T02:28:04.694441+00:00",
-      "errors": []
+      "lastChecked": "2026-12-22T14:28:29.262146+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "women-s-rights-national-historical-park": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-12-08T02:28:20.433941+00:00",
+      "lastChecked": "2026-12-22T14:28:45.724267+00:00",
       "errors": []
     },
     "allegheny-portage-railroad-national-historic-site": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-08T02:28:32.431451+00:00",
+      "lastChecked": "2026-12-22T14:28:56.118488+00:00",
       "errors": []
     },
     "amache-national-historic-site": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-08T02:28:40.063306+00:00",
+      "lastChecked": "2026-12-22T14:29:03.507988+00:00",
       "errors": []
     },
     "andersonville-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-08T18:52:20.604932+00:00",
+      "lastChecked": "2026-12-22T14:29:47.398435+00:00",
       "errors": []
     },
     "andrew-johnson-national-historic-site": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-08T18:52:32.387983+00:00",
-      "errors": []
+      "lastChecked": "2026-12-22T14:29:57.973456+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "bent-s-old-fort-national-historic-site": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-08T18:52:53.211377+00:00",
-      "errors": []
+      "lastChecked": "2026-12-22T14:30:08.491671+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "blackwell-school-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-08T18:52:55.554971+00:00",
+      "lastChecked": "2026-12-22T14:30:10.113734+00:00",
       "errors": []
     },
     "boston-african-american-national-historic-site": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-12-08T18:53:09.336135+00:00",
+      "lastChecked": "2026-12-22T14:30:43.177990+00:00",
       "errors": []
     },
     "carl-sandburg-home-national-historic-site": {
