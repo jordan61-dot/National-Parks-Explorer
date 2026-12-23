@@ -543,126 +543,119 @@
     "carl-sandburg-home-national-historic-site": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-08T18:53:27.648532+00:00",
+      "lastChecked": "2026-12-23T06:19:27.002500+00:00",
       "errors": [
-        "asset fd78a33e-d4cd-4453-92c6-0da3571ab4a5: untrusted asset URL",
-        "asset cc18414b-127e-421d-959e-04521f8a5ed6: untrusted asset URL",
-        "asset fa0796f7-7629-43b5-afcc-f7d20b34eca0: untrusted asset URL",
-        "asset fe46db20-e4a4-4b1d-8819-731a9419632d: untrusted asset URL",
-        "asset 2fa6e05e-4d90-4264-ae22-470f4bcbfa40: untrusted asset URL",
-        "asset e3fe4589-b7ad-429b-ae56-fc41660c9b39: untrusted asset URL",
-        "asset 9b99981f-f88c-4070-b7c8-244cf9cb5bd2: untrusted asset URL",
-        "asset 894c4217-0295-448e-82b8-f13bd6305e5f: untrusted asset URL",
-        "asset 3cff6943-0ece-45af-8687-ffd1a9b73e3d: untrusted asset URL",
-        "asset d67524c3-7993-4e3e-8e98-ff8ceab5e7ab: untrusted asset URL"
+        "search or source HTTP 504"
       ]
     },
     "carter-g-woodson-home-national-historic-site": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-08T18:53:39.685380+00:00",
+      "lastChecked": "2026-12-23T06:19:45.288527+00:00",
       "errors": []
     },
     "charles-pinckney-national-historic-site": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-08T18:53:47.006162+00:00",
+      "lastChecked": "2026-12-23T06:19:51.154892+00:00",
       "errors": []
     },
     "christiansted-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-08T18:53:53.784557+00:00",
+      "lastChecked": "2026-12-23T06:20:03.240486+00:00",
       "errors": []
     },
     "clara-barton-national-historic-site": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-08T18:54:01.475920+00:00",
+      "lastChecked": "2026-12-23T06:20:18.670074+00:00",
       "errors": []
     },
     "edgar-allan-poe-national-historic-site": {
       "accepted": 0,
       "candidates": 6,
-      "lastChecked": "2026-12-08T18:54:12.321742+00:00",
+      "lastChecked": "2026-12-23T06:20:45.858860+00:00",
       "errors": []
     },
     "eisenhower-national-historic-site": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-08T18:54:22.638974+00:00",
+      "lastChecked": "2026-12-23T06:21:05.888655+00:00",
       "errors": []
     },
     "eleanor-roosevelt-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-08T18:54:36.636508+00:00",
+      "lastChecked": "2026-12-23T06:21:36.212781+00:00",
       "errors": []
     },
     "eugene-o-neill-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-08T18:54:45.050942+00:00",
+      "lastChecked": "2026-12-23T06:21:57.813163+00:00",
       "errors": []
     },
     "first-ladies-national-historic-site": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-08T18:54:59.348206+00:00",
+      "lastChecked": "2026-12-23T06:22:10.388680+00:00",
       "errors": []
     },
     "ford-s-theatre-national-historic-site": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-08T18:55:18.899650+00:00",
+      "lastChecked": "2026-12-23T06:22:21.362007+00:00",
       "errors": []
     },
     "fort-bowie-national-historic-site": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-08T18:55:29.115114+00:00",
+      "lastChecked": "2026-12-23T06:22:31.199507+00:00",
       "errors": []
     },
     "fort-davis-national-historic-site": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-08T18:55:54.597376+00:00",
+      "lastChecked": "2026-12-23T06:22:52.620176+00:00",
       "errors": []
     },
     "fort-laramie-national-historic-site": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-08T18:56:03.787411+00:00",
+      "lastChecked": "2026-12-23T06:23:19.523813+00:00",
       "errors": []
     },
     "fort-larned-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-08T18:56:17.094928+00:00",
-      "errors": []
+      "lastChecked": "2026-12-23T06:23:30.058451+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "fort-point-national-historic-site": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-12-09T11:45:52.203456+00:00",
+      "lastChecked": "2026-12-23T06:23:55.289227+00:00",
       "errors": []
     },
     "fort-raleigh-national-historic-site": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-12-09T11:45:59.398972+00:00",
+      "lastChecked": "2026-12-23T06:24:12.892076+00:00",
       "errors": []
     },
     "fort-scott-national-historic-site": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-12-09T11:46:11.741684+00:00",
+      "lastChecked": "2026-12-23T06:24:32.494278+00:00",
       "errors": []
     },
     "fort-smith-national-historic-site": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-09T11:46:26.370095+00:00",
+      "lastChecked": "2026-12-23T06:24:52.271830+00:00",
       "errors": [
         "asset 91733664-05a3-4f6e-9c35-a3e6992a1b0a: no verified small image"
       ]
@@ -670,7 +663,7 @@
     "fort-union-trading-post-national-historic-site": {
       "accepted": 1,
       "candidates": 0,
-      "lastChecked": "2026-12-09T11:46:41.289313+00:00",
+      "lastChecked": "2026-12-23T06:25:12.706050+00:00",
       "errors": []
     },
     "fort-vancouver-national-historic-site": {
