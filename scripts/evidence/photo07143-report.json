@@ -669,125 +669,125 @@
     "fort-vancouver-national-historic-site": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-09T11:46:48.727840+00:00",
+      "lastChecked": "2026-12-23T14:09:04.782003+00:00",
       "errors": []
     },
     "frederick-douglass-national-historic-site": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-09T11:47:00.198622+00:00",
-      "errors": []
+      "lastChecked": "2026-12-23T14:09:15.289726+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "frederick-law-olmsted-national-historic-site": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-09T11:47:14.151062+00:00",
-      "errors": []
+      "lastChecked": "2026-12-23T14:09:31.483153+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "friendship-hill-national-historic-site": {
       "accepted": 0,
       "candidates": 6,
-      "lastChecked": "2026-12-09T11:47:23.307965+00:00",
+      "lastChecked": "2026-12-23T14:09:48.635920+00:00",
       "errors": []
     },
     "grant-kohrs-ranch-national-historic-site": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-09T11:47:31.979595+00:00",
+      "lastChecked": "2026-12-23T14:10:14.220431+00:00",
       "errors": []
     },
     "hampton-national-historic-site": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-09T11:47:40.190432+00:00",
+      "lastChecked": "2026-12-23T14:10:31.977949+00:00",
       "errors": []
     },
     "harry-s-truman-national-historic-site": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-12-09T11:47:54.435565+00:00",
+      "lastChecked": "2026-12-23T14:11:11.108287+00:00",
       "errors": []
     },
     "herbert-hoover-national-historic-site": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-12-09T11:48:04.890435+00:00",
+      "lastChecked": "2026-12-23T14:11:26.238633+00:00",
       "errors": []
     },
     "home-of-franklin-d-roosevelt-national-historic-site": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-09T11:48:19.585343+00:00",
+      "lastChecked": "2026-12-23T14:11:54.432919+00:00",
       "errors": []
     },
     "hopewell-furnace-national-historic-site": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-12-09T11:48:47.916783+00:00",
+      "lastChecked": "2026-12-23T14:12:43.334557+00:00",
       "errors": []
     },
     "honouliuli-national-historic-site": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-09T11:48:53.651856+00:00",
+      "lastChecked": "2026-12-23T14:12:49.327260+00:00",
       "errors": []
     },
     "hubbell-trading-post-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-09T11:49:04.484708+00:00",
+      "lastChecked": "2026-12-23T14:13:03.205786+00:00",
       "errors": []
     },
     "james-a-garfield-national-historic-site": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-09T11:49:11.121989+00:00",
+      "lastChecked": "2026-12-23T14:13:11.080626+00:00",
       "errors": []
     },
     "john-fitzgerald-kennedy-national-historic-site": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-09T11:49:20.451915+00:00",
+      "lastChecked": "2026-12-23T14:13:22.890995+00:00",
       "errors": []
     },
     "john-muir-national-historic-site": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-09T11:49:30.429495+00:00",
+      "lastChecked": "2026-12-23T14:13:32.944539+00:00",
       "errors": []
     },
     "knife-river-indian-villages-national-historic-site": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-12-10T03:24:38.881670+00:00",
-      "errors": [
-        "search failed: The read operation timed out"
-      ]
+      "lastChecked": "2026-12-23T14:13:45.339384+00:00",
+      "errors": []
     },
     "lincoln-home-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-10T03:25:14.431705+00:00",
-      "errors": [
-        "search failed: The read operation timed out"
-      ]
+      "lastChecked": "2026-12-23T14:14:08.879731+00:00",
+      "errors": []
     },
     "little-rock-central-high-school-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-10T03:26:04.471047+00:00",
+      "lastChecked": "2026-12-23T14:14:41.454584+00:00",
       "errors": []
     },
     "longfellow-washington-s-headquarters-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-10T03:26:30.008090+00:00",
+      "lastChecked": "2026-12-23T14:15:11.372896+00:00",
       "errors": []
     },
     "maggie-l-walker-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-10T03:26:47.606853+00:00",
+      "lastChecked": "2026-12-23T14:15:26.418090+00:00",
       "errors": []
     },
     "manzanar-national-historic-site": {
