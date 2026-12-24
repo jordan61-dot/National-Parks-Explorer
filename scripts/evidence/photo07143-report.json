@@ -793,126 +793,152 @@
     "manzanar-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-10T03:26:56.333356+00:00",
+      "lastChecked": "2026-12-24T06:32:13.210549+00:00",
       "errors": []
     },
     "martin-van-buren-national-historic-site": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-12-10T03:27:10.622508+00:00",
+      "lastChecked": "2026-12-24T06:32:51.053135+00:00",
       "errors": []
     },
     "mary-mcleod-bethune-council-house-national-historic-site": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-10T03:27:28.051463+00:00",
-      "errors": []
+      "lastChecked": "2026-12-24T06:33:18.868299+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "minidoka-national-historic-site": {
       "accepted": 0,
       "candidates": 6,
-      "lastChecked": "2026-12-10T03:27:34.005751+00:00",
+      "lastChecked": "2026-12-24T06:33:41.519080+00:00",
       "errors": [
-        "asset ca6b3984-155d-4519-3e4d-a843612dee02: no verified small image"
+        "search or source HTTP 504"
       ]
     },
     "minuteman-missile-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-10T03:27:47.081237+00:00",
+      "lastChecked": "2026-12-24T06:34:26.502519+00:00",
       "errors": []
     },
     "new-philadelphia-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-10T03:27:53.829469+00:00",
-      "errors": []
+      "lastChecked": "2026-12-24T06:34:37.282387+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "nicodemus-national-historic-site": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-10T03:28:02.327425+00:00",
+      "lastChecked": "2026-12-24T06:34:59.205788+00:00",
       "errors": []
     },
     "ninety-six-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-10T03:28:14.201489+00:00",
-      "errors": []
+      "lastChecked": "2026-12-24T06:35:15.013059+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "pennsylvania-avenue-national-historic-site": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-10T03:28:27.410803+00:00",
-      "errors": []
+      "lastChecked": "2026-12-24T06:35:52.016061+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "president-william-jefferson-clinton-birthplace-home-national-historic-site": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-10T03:28:44.489553+00:00",
-      "errors": []
+      "lastChecked": "2026-12-24T06:36:02.791330+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "pu-ukohola-heiau-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-10T03:28:46.953598+00:00",
-      "errors": []
+      "lastChecked": "2026-12-24T06:36:13.585430+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "sagamore-hill-national-historic-site": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-12-10T03:28:57.132902+00:00",
-      "errors": []
+      "lastChecked": "2026-12-24T06:36:24.372338+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "saint-paul-s-church-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-10T03:29:11.641947+00:00",
-      "errors": []
+      "lastChecked": "2026-12-24T06:37:03.029387+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "san-juan-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-10T03:29:28.937756+00:00",
-      "errors": []
+      "lastChecked": "2026-12-24T06:37:13.837606+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "sand-creek-massacre-national-historic-site": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-12-10T03:29:45.118551+00:00",
+      "lastChecked": "2026-12-24T06:37:30.135712+00:00",
       "errors": [
-        "asset 371b4839-155d-451f-67e3-9f45117a4260: duplicate image content"
+        "search or source HTTP 504"
       ]
     },
     "saugus-iron-works-national-historic-site": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-10T23:14:25.771885+00:00",
+      "lastChecked": "2026-12-24T06:38:02.058689+00:00",
       "errors": []
     },
     "springfield-armory-national-historic-site": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-10T23:14:39.744225+00:00",
-      "errors": []
+      "lastChecked": "2026-12-24T06:38:12.838596+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "steamtown-national-historic-site": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-12-10T23:14:54.837771+00:00",
-      "errors": []
+      "lastChecked": "2026-12-24T06:38:23.640131+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "theodore-roosevelt-birthplace-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-10T23:15:02.565755+00:00",
-      "errors": []
+      "lastChecked": "2026-12-24T06:38:34.418018+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "theodore-roosevelt-inaugural-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-10T23:15:12.395060+00:00",
-      "errors": []
+      "lastChecked": "2026-12-24T06:38:56.118377+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "thomas-stone-national-historic-site": {
       "accepted": 0,
