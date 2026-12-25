@@ -1083,97 +1083,101 @@
     "flight-93-national-memorial": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-11T15:30:01.777426+00:00",
+      "lastChecked": "2026-12-25T06:36:29.982887+00:00",
       "errors": []
     },
     "fort-caroline-national-memorial": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-11T15:30:10.224215+00:00",
+      "lastChecked": "2026-12-25T06:37:14.003426+00:00",
       "errors": []
     },
     "franklin-delano-roosevelt-memorial": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-12-11T15:30:15.980848+00:00",
+      "lastChecked": "2026-12-25T06:37:31.276358+00:00",
       "errors": []
     },
     "general-grant-national-memorial": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-12-11T15:30:26.744430+00:00",
+      "lastChecked": "2026-12-25T06:37:58.702812+00:00",
       "errors": []
     },
     "hamilton-grange-national-memorial": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-11T15:30:33.548820+00:00",
+      "lastChecked": "2026-12-25T06:38:10.396203+00:00",
       "errors": []
     },
     "johnstown-flood-national-memorial": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-11T15:30:40.783254+00:00",
+      "lastChecked": "2026-12-25T06:38:36.121648+00:00",
       "errors": []
     },
     "korean-war-veterans-memorial": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-12-11T15:30:47.779180+00:00",
+      "lastChecked": "2026-12-25T06:39:02.221178+00:00",
       "errors": []
     },
     "lincoln-boyhood-national-memorial": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-11T15:30:55.067663+00:00",
-      "errors": []
+      "lastChecked": "2026-12-25T06:39:25.728890+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "lincoln-memorial": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-11T15:31:04.984997+00:00",
+      "lastChecked": "2026-12-25T06:40:01.630262+00:00",
       "errors": []
     },
     "lyndon-baines-johnson-memorial-grove-on-the-potomac": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-11T15:31:12.219074+00:00",
+      "lastChecked": "2026-12-25T06:40:41.830897+00:00",
       "errors": []
     },
     "martin-luther-king-jr-memorial": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-11T15:31:23.646179+00:00",
+      "lastChecked": "2026-12-25T06:41:16.939773+00:00",
       "errors": []
     },
     "mount-rushmore-national-memorial": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-11T15:31:39.148852+00:00",
+      "lastChecked": "2026-12-25T06:41:53.880773+00:00",
       "errors": []
     },
     "pearl-harbor-national-memorial": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-11T15:31:59.207557+00:00",
-      "errors": []
+      "lastChecked": "2026-12-25T06:42:17.957663+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "perry-s-victory-and-international-peace-memorial": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-12-11T15:32:14.179508+00:00",
+      "lastChecked": "2026-12-25T06:42:28.993450+00:00",
       "errors": []
     },
     "port-chicago-naval-magazine-national-memorial": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-11T15:32:31.854368+00:00",
+      "lastChecked": "2026-12-25T06:43:02.391825+00:00",
       "errors": []
     },
     "roger-williams-national-memorial": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-12T09:49:09.628266+00:00",
+      "lastChecked": "2026-12-25T06:43:44.914562+00:00",
       "errors": [
         "asset 83431c1c-9ab0-4fd9-9296-5c4c225b9cda: untrusted asset URL",
         "asset 858ca323-b963-488f-9d25-6298538d603b: untrusted asset URL"
@@ -1182,25 +1186,25 @@
     "thaddeus-kosciuszko-national-memorial": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-12-12T09:49:16.080666+00:00",
+      "lastChecked": "2026-12-25T06:44:06.628993+00:00",
       "errors": []
     },
     "theodore-roosevelt-island": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-12T09:49:25.803310+00:00",
+      "lastChecked": "2026-12-25T06:44:39.868834+00:00",
       "errors": []
     },
     "thomas-jefferson-memorial": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-12T09:49:34.150984+00:00",
+      "lastChecked": "2026-12-25T06:45:02.528645+00:00",
       "errors": []
     },
     "vietnam-veterans-memorial": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-12T09:49:40.802361+00:00",
+      "lastChecked": "2026-12-25T06:45:25.536208+00:00",
       "errors": []
     },
     "washington-monument": {
