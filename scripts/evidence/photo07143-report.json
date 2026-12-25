@@ -1210,121 +1210,123 @@
     "washington-monument": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-12T09:49:48.135713+00:00",
-      "errors": []
+      "lastChecked": "2026-12-25T18:53:13.828119+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "world-war-i-memorial": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-12T09:49:59.185446+00:00",
+      "lastChecked": "2026-12-25T18:53:47.595771+00:00",
       "errors": []
     },
     "world-war-ii-memorial": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-12T09:50:14.585012+00:00",
+      "lastChecked": "2026-12-25T18:54:22.942967+00:00",
       "errors": []
     },
     "wright-brothers-national-memorial": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-12T09:50:27.320153+00:00",
+      "lastChecked": "2026-12-25T18:54:38.594547+00:00",
       "errors": []
     },
     "african-burial-ground-national-monument": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-12T09:50:40.574911+00:00",
+      "lastChecked": "2026-12-25T18:54:56.111243+00:00",
       "errors": []
     },
     "agate-fossil-beds-national-monument": {
       "accepted": 1,
       "candidates": 4,
-      "lastChecked": "2026-12-12T09:50:50.725313+00:00",
+      "lastChecked": "2026-12-25T18:55:29.175867+00:00",
       "errors": []
     },
     "alibates-flint-quarries-national-monument": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-12-12T09:51:01.467349+00:00",
+      "lastChecked": "2026-12-25T18:55:39.824687+00:00",
       "errors": []
     },
     "aniakchak-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-12T09:51:09.420209+00:00",
+      "lastChecked": "2026-12-25T18:55:57.521734+00:00",
       "errors": []
     },
     "aztec-ruins-national-monument": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-12T09:51:22.212013+00:00",
+      "lastChecked": "2026-12-25T18:56:30.804119+00:00",
       "errors": []
     },
     "bandelier-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-12T09:51:28.838690+00:00",
+      "lastChecked": "2026-12-25T18:57:19.522790+00:00",
       "errors": []
     },
     "belmont-paul-women-s-equality-national-monument": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-12T09:51:39.026651+00:00",
+      "lastChecked": "2026-12-25T18:58:05.364358+00:00",
       "errors": []
     },
     "birmingham-civil-rights-national-monument": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-12T09:51:46.673266+00:00",
+      "lastChecked": "2026-12-25T18:58:15.830441+00:00",
       "errors": []
     },
     "booker-t-washington-national-monument": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-12-12T09:51:55.222746+00:00",
+      "lastChecked": "2026-12-25T18:58:26.796424+00:00",
       "errors": []
     },
     "buck-island-reef-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-12T09:52:18.456948+00:00",
+      "lastChecked": "2026-12-25T18:58:37.935106+00:00",
       "errors": []
     },
     "cabrillo-national-monument": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-12-12T09:52:31.422878+00:00",
+      "lastChecked": "2026-12-25T18:58:48.054748+00:00",
       "errors": []
     },
     "camp-nelson-national-monument": {
       "accepted": 0,
       "candidates": 7,
-      "lastChecked": "2026-12-13T21:59:42.677743+00:00",
+      "lastChecked": "2026-12-25T18:59:12.872998+00:00",
       "errors": []
     },
     "canyon-de-chelly-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-13T21:59:49.406300+00:00",
+      "lastChecked": "2026-12-25T18:59:24.123272+00:00",
       "errors": []
     },
     "cape-krusenstern-national-monument": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-12-13T21:59:56.168926+00:00",
+      "lastChecked": "2026-12-25T18:59:58.150850+00:00",
       "errors": []
     },
     "capulin-volcano-national-monument": {
       "accepted": 0,
       "candidates": 6,
-      "lastChecked": "2026-12-13T22:00:02.994526+00:00",
+      "lastChecked": "2026-12-25T19:00:09.015906+00:00",
       "errors": []
     },
     "carlisle-federal-indian-boarding-school-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-13T22:00:06.070114+00:00",
+      "lastChecked": "2026-12-25T19:00:18.390845+00:00",
       "errors": []
     },
     "casa-grande-ruins-national-monument": {
