@@ -1574,123 +1574,127 @@
     "medgar-and-myrlie-evers-home-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-15T14:16:48.913778+00:00",
+      "lastChecked": "2026-12-26T22:10:26.790558+00:00",
       "errors": []
     },
     "mill-springs-battlefield-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-15T14:17:23.004337+00:00",
+      "lastChecked": "2026-12-26T22:10:51.777176+00:00",
       "errors": []
     },
     "montezuma-castle-national-monument": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-12-15T14:17:38.455922+00:00",
-      "errors": []
+      "lastChecked": "2026-12-26T22:11:15.005329+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "muir-woods-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-15T14:17:54.291763+00:00",
+      "lastChecked": "2026-12-26T22:11:44.938342+00:00",
       "errors": []
     },
     "natural-bridges-national-monument": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-12-15T14:18:14.115120+00:00",
+      "lastChecked": "2026-12-26T22:11:59.210036+00:00",
       "errors": []
     },
     "navajo-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-15T14:18:25.569494+00:00",
+      "lastChecked": "2026-12-26T22:12:12.970266+00:00",
       "errors": []
     },
     "oregon-caves-national-monument-and-preserve": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-15T14:19:01.150986+00:00",
-      "errors": [
-        "search failed: The read operation timed out"
-      ]
+      "lastChecked": "2026-12-26T22:12:45.832660+00:00",
+      "errors": []
     },
     "organ-pipe-cactus-national-monument": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-15T14:19:33.804030+00:00",
+      "lastChecked": "2026-12-26T22:12:59.955665+00:00",
       "errors": []
     },
     "petroglyph-national-monument": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-12-15T14:19:55.207355+00:00",
+      "lastChecked": "2026-12-26T22:13:08.108008+00:00",
       "errors": []
     },
     "pipe-spring-national-monument": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-15T14:20:20.869845+00:00",
+      "lastChecked": "2026-12-26T22:13:33.214822+00:00",
       "errors": []
     },
     "pipestone-national-monument": {
       "accepted": 0,
       "candidates": 6,
-      "lastChecked": "2026-12-15T14:20:37.332504+00:00",
+      "lastChecked": "2026-12-26T22:13:46.278821+00:00",
       "errors": []
     },
     "poverty-point-national-monument": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-15T14:20:50.514658+00:00",
+      "lastChecked": "2026-12-26T22:13:54.859838+00:00",
       "errors": []
     },
     "rainbow-bridge-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-15T14:21:08.186707+00:00",
+      "lastChecked": "2026-12-26T22:14:11.874497+00:00",
       "errors": []
     },
     "russell-cave-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-15T14:21:29.914714+00:00",
-      "errors": []
+      "lastChecked": "2026-12-26T22:14:40.877552+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "salinas-pueblo-missions-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-15T14:21:57.169764+00:00",
-      "errors": []
+      "lastChecked": "2026-12-26T22:14:51.690524+00:00",
+      "errors": [
+        "search or source HTTP 504"
+      ]
     },
     "scotts-bluff-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-16T08:44:28.665289+00:00",
+      "lastChecked": "2026-12-26T22:15:35.161041+00:00",
       "errors": []
     },
     "springfield-1908-race-riot-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-16T08:44:31.120460+00:00",
+      "lastChecked": "2026-12-26T22:15:40.892883+00:00",
       "errors": []
     },
     "statue-of-liberty-national-monument": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-16T08:44:43.260909+00:00",
+      "lastChecked": "2026-12-26T22:16:01.106737+00:00",
       "errors": []
     },
     "stonewall-national-monument": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-16T08:44:49.448700+00:00",
+      "lastChecked": "2026-12-26T22:16:10.491095+00:00",
       "errors": []
     },
     "sunset-crater-volcano-national-monument": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-16T08:45:04.638563+00:00",
+      "lastChecked": "2026-12-26T22:16:42.948673+00:00",
       "errors": []
     },
     "timpanogos-cave-national-monument": {
