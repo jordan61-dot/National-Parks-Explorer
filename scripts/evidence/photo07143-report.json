@@ -1820,129 +1820,121 @@
     "channel-islands-national-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-16T21:19:15.361133+00:00",
+      "lastChecked": "2026-12-27T13:43:45.458916+00:00",
       "errors": []
     },
     "chiricahua-national-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-16T21:19:27.690725+00:00",
+      "lastChecked": "2026-12-27T13:43:52.488248+00:00",
       "errors": []
     },
     "congaree-national-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-16T21:19:40.629781+00:00",
+      "lastChecked": "2026-12-27T13:43:58.897415+00:00",
       "errors": []
     },
     "crater-lake-national-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-16T21:21:08.980367+00:00",
-      "errors": [
-        "search failed: The read operation timed out"
-      ]
+      "lastChecked": "2026-12-27T13:44:20.222190+00:00",
+      "errors": []
     },
     "cuyahoga-valley-national-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-16T21:21:44.494606+00:00",
-      "errors": [
-        "search failed: The read operation timed out"
-      ]
+      "lastChecked": "2026-12-27T13:44:45.463219+00:00",
+      "errors": []
     },
     "death-valley-national-park": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-12-16T21:22:24.645553+00:00",
+      "lastChecked": "2026-12-27T13:45:10.169406+00:00",
       "errors": []
     },
     "denali-national-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-16T21:22:56.833785+00:00",
+      "lastChecked": "2026-12-27T13:45:22.828680+00:00",
       "errors": []
     },
     "dry-tortugas-national-park": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-12-16T21:23:12.714925+00:00",
+      "lastChecked": "2026-12-27T13:45:34.191943+00:00",
       "errors": []
     },
     "everglades-national-park": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-16T21:23:44.109986+00:00",
+      "lastChecked": "2026-12-27T13:45:50.770149+00:00",
       "errors": []
     },
     "gates-of-the-arctic-national-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-16T21:25:12.496129+00:00",
+      "lastChecked": "2026-12-27T13:46:01.602685+00:00",
       "errors": []
     },
     "gateway-arch-national-park": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-16T21:25:48.081825+00:00",
-      "errors": [
-        "search failed: The read operation timed out"
-      ]
+      "lastChecked": "2026-12-27T13:46:19.334897+00:00",
+      "errors": []
     },
     "glacier-bay-national-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-16T21:26:23.596208+00:00",
-      "errors": [
-        "search failed: The read operation timed out"
-      ]
+      "lastChecked": "2026-12-27T13:46:35.597096+00:00",
+      "errors": []
     },
     "glacier-national-park": {
       "accepted": 0,
       "candidates": 7,
-      "lastChecked": "2026-12-16T21:27:43.026047+00:00",
+      "lastChecked": "2026-12-27T13:47:04.858268+00:00",
       "errors": []
     },
     "grand-canyon-national-park": {
       "accepted": 2,
       "candidates": 6,
-      "lastChecked": "2026-12-16T21:28:17.544129+00:00",
+      "lastChecked": "2026-12-27T13:47:26.772221+00:00",
       "errors": []
     },
     "grand-teton-national-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-16T21:28:50.656374+00:00",
+      "lastChecked": "2026-12-27T13:47:44.218979+00:00",
       "errors": []
     },
     "great-basin-national-park": {
       "accepted": 3,
       "candidates": 5,
-      "lastChecked": "2026-12-17T06:15:18.475466+00:00",
+      "lastChecked": "2026-12-27T13:48:01.112435+00:00",
       "errors": []
     },
     "great-sand-dunes-national-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-17T06:16:17.711145+00:00",
+      "lastChecked": "2026-12-27T13:48:31.442028+00:00",
       "errors": []
     },
     "great-smoky-mountains-national-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-17T06:16:46.244205+00:00",
+      "lastChecked": "2026-12-27T13:48:48.695542+00:00",
       "errors": []
     },
     "guadalupe-mountains-national-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-17T06:16:59.186459+00:00",
+      "lastChecked": "2026-12-27T13:48:55.646652+00:00",
       "errors": []
     },
     "haleakala-national-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-17T06:17:01.437695+00:00",
+      "lastChecked": "2026-12-27T13:48:57.207516+00:00",
       "errors": []
     },
     "hawai-i-volcanoes-national-park": {
