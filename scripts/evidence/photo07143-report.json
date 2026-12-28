@@ -2180,67 +2180,69 @@
     "big-cypress-national-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-17T22:20:11.030878+00:00",
+      "lastChecked": "2026-12-28T22:48:42.523101+00:00",
       "errors": []
     },
     "big-thicket-national-preserve": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-17T22:20:17.505132+00:00",
+      "lastChecked": "2026-12-28T22:49:10.084645+00:00",
       "errors": []
     },
     "craters-of-the-moon-national-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-17T22:20:28.855646+00:00",
+      "lastChecked": "2026-12-28T22:50:06.825492+00:00",
       "errors": []
     },
     "denali-national-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-17T22:20:38.336671+00:00",
+      "lastChecked": "2026-12-28T22:50:32.028572+00:00",
       "errors": []
     },
     "gates-of-the-arctic-national-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-17T22:20:50.076460+00:00",
+      "lastChecked": "2026-12-28T22:50:54.532018+00:00",
       "errors": []
     },
     "glacier-bay-national-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-17T22:21:13.468116+00:00",
+      "lastChecked": "2026-12-28T22:51:50.259556+00:00",
       "errors": []
     },
     "great-sand-dunes-national-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-17T22:21:44.665136+00:00",
-      "errors": []
+      "lastChecked": "2026-12-28T22:52:25.782980+00:00",
+      "errors": [
+        "search failed: The read operation timed out"
+      ]
     },
     "katmai-national-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-17T22:21:51.773580+00:00",
+      "lastChecked": "2026-12-28T22:53:21.874564+00:00",
       "errors": []
     },
     "lake-clark-national-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-17T22:22:02.340183+00:00",
+      "lastChecked": "2026-12-28T22:53:59.224322+00:00",
       "errors": []
     },
     "little-river-canyon-national-preserve": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-12-17T22:22:13.726552+00:00",
+      "lastChecked": "2026-12-28T22:55:06.079075+00:00",
       "errors": []
     },
     "mojave-national-preserve": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-12-17T22:22:25.076073+00:00",
+      "lastChecked": "2026-12-28T22:55:52.841497+00:00",
       "errors": [
         "asset e5e106fb-9588-4f77-af8a-af059096564a: no verified small image"
       ]
@@ -2248,55 +2250,55 @@
     "noatak-national-preserve": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-12-17T22:22:30.604868+00:00",
+      "lastChecked": "2026-12-28T22:56:22.350157+00:00",
       "errors": []
     },
     "tallgrass-prairie-national-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-17T22:22:51.429808+00:00",
+      "lastChecked": "2026-12-28T22:57:05.512410+00:00",
       "errors": []
     },
     "timucuan-ecological-and-historic-preserve": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-17T22:22:56.767421+00:00",
+      "lastChecked": "2026-12-28T22:57:22.951638+00:00",
       "errors": []
     },
     "valles-caldera-national-preserve": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-12-17T22:23:03.238948+00:00",
+      "lastChecked": "2026-12-28T22:57:35.795335+00:00",
       "errors": []
     },
     "wrangell-st-elias-national-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-18T05:40:30.111437+00:00",
+      "lastChecked": "2026-12-28T22:58:01.278813+00:00",
       "errors": []
     },
     "yukon-charley-rivers-national-preserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-18T05:40:45.491485+00:00",
+      "lastChecked": "2026-12-28T22:58:40.597218+00:00",
       "errors": []
     },
     "city-of-rocks-national-reserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-18T05:40:54.389824+00:00",
+      "lastChecked": "2026-12-28T22:59:00.392623+00:00",
       "errors": []
     },
     "ebey-s-landing-national-historical-reserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-18T05:41:08.271405+00:00",
+      "lastChecked": "2026-12-28T22:59:28.494090+00:00",
       "errors": []
     },
     "amistad-national-recreation-area": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-18T05:41:15.178813+00:00",
+      "lastChecked": "2026-12-28T22:59:55.814249+00:00",
       "errors": []
     },
     "bighorn-canyon-national-recreation-area": {
