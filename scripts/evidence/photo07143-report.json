@@ -2304,13 +2304,13 @@
     "bighorn-canyon-national-recreation-area": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-18T05:41:36.963402+00:00",
+      "lastChecked": "2026-12-29T07:29:06.387231+00:00",
       "errors": []
     },
     "boston-harbor-islands-national-recreation-area": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-18T05:42:38.511223+00:00",
+      "lastChecked": "2026-12-29T07:29:25.889927+00:00",
       "errors": [
         "asset b92b8a61-e2fe-4239-90b7-1f6c29d0e837: duplicate image content"
       ]
@@ -2318,109 +2318,109 @@
     "chattahoochee-river-national-recreation-area": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-18T05:42:48.074034+00:00",
+      "lastChecked": "2026-12-29T07:29:32.441654+00:00",
       "errors": []
     },
     "chickasaw-national-recreation-area": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-18T05:42:58.652447+00:00",
+      "lastChecked": "2026-12-29T07:29:38.880077+00:00",
       "errors": []
     },
     "curecanti-national-recreation-area": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-18T05:43:08.422490+00:00",
+      "lastChecked": "2026-12-29T07:29:45.392955+00:00",
       "errors": []
     },
     "delaware-water-gap-national-recreation-area": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-18T05:43:30.557810+00:00",
+      "lastChecked": "2026-12-29T07:30:01.226928+00:00",
       "errors": []
     },
     "gateway-national-recreation-area": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-18T05:43:42.649671+00:00",
+      "lastChecked": "2026-12-29T07:30:14.777186+00:00",
       "errors": []
     },
     "gauley-river-national-recreation-area": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-18T05:43:54.257607+00:00",
+      "lastChecked": "2026-12-29T07:30:23.746082+00:00",
       "errors": []
     },
     "glen-canyon-national-recreation-area": {
       "accepted": 0,
       "candidates": 6,
-      "lastChecked": "2026-12-18T05:44:12.278932+00:00",
+      "lastChecked": "2026-12-29T07:30:43.917869+00:00",
       "errors": []
     },
     "golden-gate-national-recreation-area": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-18T05:44:27.276154+00:00",
+      "lastChecked": "2026-12-29T07:31:00.815389+00:00",
       "errors": []
     },
     "lake-chelan-national-recreation-area": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-18T05:44:35.357140+00:00",
+      "lastChecked": "2026-12-29T07:31:13.662319+00:00",
       "errors": []
     },
     "lake-mead-national-recreation-area": {
       "accepted": 0,
       "candidates": 6,
-      "lastChecked": "2026-12-18T05:44:49.886313+00:00",
+      "lastChecked": "2026-12-29T07:31:34.973422+00:00",
       "errors": []
     },
     "lake-meredith-national-recreation-area": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-18T05:44:57.921389+00:00",
+      "lastChecked": "2026-12-29T07:31:47.255387+00:00",
       "errors": []
     },
     "lake-roosevelt-national-recreation-area": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-18T05:45:10.994187+00:00",
+      "lastChecked": "2026-12-29T07:32:04.529664+00:00",
       "errors": []
     },
     "ross-lake-national-recreation-area": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-18T05:45:25.879918+00:00",
+      "lastChecked": "2026-12-29T07:32:29.129971+00:00",
       "errors": []
     },
     "santa-monica-mountains-national-recreation-area": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-18T22:14:23.422122+00:00",
+      "lastChecked": "2026-12-29T07:32:42.900019+00:00",
       "errors": []
     },
     "whiskeytown-shasta-trinity-national-recreation-area": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-18T22:14:32.106574+00:00",
+      "lastChecked": "2026-12-29T07:32:50.078012+00:00",
       "errors": []
     },
     "big-south-fork-national-river-and-recreation-area": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-18T22:15:00.988553+00:00",
+      "lastChecked": "2026-12-29T07:33:19.652488+00:00",
       "errors": []
     },
     "buffalo-national-river": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-12-18T22:15:13.051357+00:00",
+      "lastChecked": "2026-12-29T07:34:04.910352+00:00",
       "errors": []
     },
     "mississippi-national-river-and-recreation-areas": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-18T22:15:27.920087+00:00",
+      "lastChecked": "2026-12-29T07:35:12.879842+00:00",
       "errors": []
     },
     "ozark-national-scenic-riverways": {
