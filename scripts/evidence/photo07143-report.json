@@ -2666,126 +2666,126 @@
     "benjamin-franklin-national-memorial": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-20T05:26:04.429699+00:00",
+      "lastChecked": "2026-12-30T19:46:21.882489+00:00",
       "errors": []
     },
     "chicago-portage-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-20T05:26:25.285929+00:00",
+      "lastChecked": "2026-12-30T19:46:53.525862+00:00",
       "errors": []
     },
     "chimney-rock-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-20T05:26:47.178121+00:00",
+      "lastChecked": "2026-12-30T19:47:25.231106+00:00",
       "errors": []
     },
     "claymont-community-center": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-20T05:27:01.922172+00:00",
+      "lastChecked": "2026-12-30T19:47:40.464678+00:00",
       "errors": []
     },
     "eutaw-springs-battlefield": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-20T05:27:09.219660+00:00",
+      "lastChecked": "2026-12-30T19:47:47.351935+00:00",
       "errors": []
     },
     "fallen-timbers-battlefield-and-fort-miamis-national-historic-site": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-20T05:27:34.323565+00:00",
-      "errors": []
+      "lastChecked": "2026-12-30T19:48:23.014789+00:00",
+      "errors": [
+        "search failed: The read operation timed out"
+      ]
     },
     "father-marquette-national-memorial": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-20T05:27:51.799076+00:00",
+      "lastChecked": "2026-12-30T19:48:52.652033+00:00",
       "errors": []
     },
     "gloria-dei-old-swedes-church-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-20T05:28:19.193113+00:00",
+      "lastChecked": "2026-12-30T19:49:49.283691+00:00",
       "errors": []
     },
     "green-springs-national-historic-landmark-district": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-20T05:29:19.777773+00:00",
-      "errors": [
-        "search failed: The read operation timed out"
-      ]
+      "lastChecked": "2026-12-30T19:50:38.489372+00:00",
+      "errors": []
     },
     "historic-camden-revolutionary-war-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-20T05:29:55.510691+00:00",
-      "errors": [
-        "search failed: The read operation timed out"
-      ]
+      "lastChecked": "2026-12-30T19:50:44.237364+00:00",
+      "errors": []
     },
     "hockessin-colored-school-107": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-20T05:30:24.991662+00:00",
+      "lastChecked": "2026-12-30T19:50:56.856470+00:00",
       "errors": []
     },
     "howard-high-school-of-technology": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-20T05:30:34.130859+00:00",
+      "lastChecked": "2026-12-30T19:51:03.847798+00:00",
       "errors": []
     },
     "ice-age-national-scientific-reserve": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-20T05:30:54.336273+00:00",
+      "lastChecked": "2026-12-30T19:52:09.189856+00:00",
       "errors": []
     },
     "international-peace-garden": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-20T05:31:10.988098+00:00",
+      "lastChecked": "2026-12-30T19:52:21.116302+00:00",
       "errors": []
     },
     "inupiat-heritage-center": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-20T05:31:13.383973+00:00",
+      "lastChecked": "2026-12-30T19:52:25.464659+00:00",
       "errors": []
     },
     "jamestown-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-20T12:41:49.116572+00:00",
+      "lastChecked": "2026-12-30T19:52:56.103473+00:00",
       "errors": []
     },
     "john-philip-sousa-middle-school": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-20T12:41:51.226148+00:00",
+      "lastChecked": "2026-12-30T19:53:05.567605+00:00",
       "errors": []
     },
     "kate-mullany-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-20T12:41:53.106569+00:00",
+      "lastChecked": "2026-12-30T19:53:21.932312+00:00",
       "errors": []
     },
     "kettle-creek-battlefield": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-20T12:42:00.116843+00:00",
+      "lastChecked": "2026-12-30T19:54:06.475698+00:00",
       "errors": []
     },
     "lower-east-side-tenement-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-20T12:42:20.088344+00:00",
-      "errors": []
+      "lastChecked": "2026-12-30T19:54:42.140354+00:00",
+      "errors": [
+        "search failed: The read operation timed out"
+      ]
     },
     "natural-bridge-state-park": {
       "accepted": 0,
