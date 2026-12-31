@@ -69,13 +69,13 @@
     "kings-mountain-national-military-park": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-21T05:59:21.865518+00:00",
+      "lastChecked": "2026-12-31T20:02:23.666776+00:00",
       "errors": []
     },
     "pea-ridge-national-military-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-21T05:59:57.469491+00:00",
+      "lastChecked": "2026-12-31T20:02:59.319510+00:00",
       "errors": [
         "search failed: The read operation timed out"
       ]
@@ -83,90 +83,106 @@
     "shiloh-national-military-park": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-21T06:00:09.052974+00:00",
+      "lastChecked": "2026-12-31T20:03:17.585751+00:00",
       "errors": []
     },
     "vicksburg-national-military-park": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-12-21T06:00:27.181821+00:00",
+      "lastChecked": "2026-12-31T20:03:41.043577+00:00",
       "errors": []
     },
     "abraham-lincoln-birthplace-national-historical-park": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-12-21T06:00:44.063387+00:00",
+      "lastChecked": "2026-12-31T20:04:42.909723+00:00",
       "errors": [
-        "asset a9fd0b21-0791-ed79-cebc-c25281aec2c4: no verified small image",
-        "asset 5bb3bdb2-1dd8-b71c-0792-aee1cd4fed6a: no verified small image",
-        "asset 5b4d1e87-1dd8-b71c-07cf-6642a5b452b6: no verified small image"
+        "search failed: The read operation timed out"
       ]
     },
     "adams-national-historical-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-21T06:01:00.448980+00:00",
-      "errors": []
+      "lastChecked": "2026-12-31T20:05:18.571917+00:00",
+      "errors": [
+        "search failed: The read operation timed out"
+      ]
     },
     "appomattox-court-house-national-historical-park": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-21T06:01:13.857656+00:00",
-      "errors": []
+      "lastChecked": "2026-12-31T20:05:54.148739+00:00",
+      "errors": [
+        "search failed: The read operation timed out"
+      ]
     },
     "blackstone-river-valley-national-historical-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-21T06:01:24.377471+00:00",
+      "lastChecked": "2026-12-31T20:06:15.944136+00:00",
       "errors": []
     },
     "boston-national-historical-park": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-12-21T06:01:36.307524+00:00",
+      "lastChecked": "2026-12-31T20:06:55.778687+00:00",
       "errors": []
     },
     "brown-v-board-of-education-national-historical-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-21T06:02:01.606012+00:00",
-      "errors": []
+      "lastChecked": "2026-12-31T20:07:58.578017+00:00",
+      "errors": [
+        "search failed: The read operation timed out"
+      ]
     },
     "cane-river-creole-national-historical-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-21T06:02:35.868243+00:00",
-      "errors": []
+      "lastChecked": "2026-12-31T20:08:34.252774+00:00",
+      "errors": [
+        "search failed: The read operation timed out"
+      ]
     },
     "cedar-creek-and-belle-grove-national-historical-park": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-21T06:02:50.401559+00:00",
-      "errors": []
+      "lastChecked": "2026-12-31T20:09:09.863064+00:00",
+      "errors": [
+        "search failed: The read operation timed out"
+      ]
     },
     "chaco-culture-national-historical-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-21T06:03:00.180311+00:00",
-      "errors": []
+      "lastChecked": "2026-12-31T20:09:45.533089+00:00",
+      "errors": [
+        "search failed: The read operation timed out"
+      ]
     },
     "chesapeake-and-ohio-canal-national-historical-park": {
       "accepted": 0,
       "candidates": 6,
-      "lastChecked": "2026-12-21T06:03:23.240259+00:00",
-      "errors": []
+      "lastChecked": "2026-12-31T20:10:21.143913+00:00",
+      "errors": [
+        "search failed: The read operation timed out"
+      ]
     },
     "colonial-national-historical-park": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-12-21T06:03:34.680189+00:00",
-      "errors": []
+      "lastChecked": "2026-12-31T20:10:42.794214+00:00",
+      "errors": [
+        "search or source HTTP 502"
+      ]
     },
     "cumberland-gap-national-historical-park": {
       "accepted": 0,
       "candidates": 4,
-      "lastChecked": "2026-12-21T15:52:49.442566+00:00",
-      "errors": []
+      "lastChecked": "2026-12-31T20:11:02.888113+00:00",
+      "errors": [
+        "search or source HTTP 503"
+      ]
     },
     "dayton-aviation-heritage-national-historical-park": {
       "accepted": 0,
