@@ -1,7 +1,31 @@
 {
   "parks": {
     "wilson-s-creek-national-battlefield": {
-      "photographs": []
+      "photographs": [
+        {
+          "id": "photo07143-7c0da042-906f-47a2-aa45-1e050ea16e31",
+          "asset": "src/media072/photo07143-7c0da042-906f-47a2-aa45-1e050ea16e31.webp",
+          "source": "https://npgallery.nps.gov/AssetDetail/7c0da042-906f-47a2-aa45-1e050ea16e31",
+          "sourcePageSha256": "ca6e668884d2f2049146b93ea76aba041fd2c6039a4d2775bc353075cf10aaf3",
+          "originalSource": "https://npgallery.nps.gov/GetAsset/7c0da042-906f-47a2-aa45-1e050ea16e31/original.jpg",
+          "downloadUrl": "https://npgallery.nps.gov/GetAsset/7c0da042-906f-47a2-aa45-1e050ea16e31/proxylores.jpg",
+          "retrievedAt": "2026-12-31T07:02:44.559288+00:00",
+          "alt": "Trees near the visitor center in fall colors next to antique cannons.",
+          "caption": "Autumn colors at Wilson's Creek",
+          "credit": "NPS/Bill Nash",
+          "license": "Public domain (NPS asset declaration)",
+          "licenseUrl": "https://www.nps.gov/aboutus/disclaimer.htm",
+          "rightsEvidence": "Public domain:Full Granting Rights",
+          "unitEvidence": "Wilson's Creek National Battlefield, Code: WICR",
+          "locationEvidence": "Park name or distinctive park name appears in the NPS title or alternative text; NPS asset explicitly identifies this unit.",
+          "locationMethod": "nps-unit",
+          "width": 500,
+          "height": 225,
+          "sha256": "ab56a8e1e9da5cfe6f81bbfe31e79747879297fcba14959bc5d7bb88bb966062",
+          "bytes": 70476,
+          "changes": "Resized NPS small version and encoded WebP; no visual alteration. Embedded EXIF/XMP preserved where present."
+        }
+      ]
     },
     "manassas-national-battlefield-park": {
       "photographs": [
