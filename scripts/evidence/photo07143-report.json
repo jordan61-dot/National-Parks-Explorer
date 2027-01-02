@@ -435,141 +435,138 @@
     "san-juan-island-national-historical-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-22T14:26:19.250108+00:00",
+      "lastChecked": "2027-01-02T06:52:28.820030+00:00",
       "errors": [
-        "search or source HTTP 504"
+        "search failed: The read operation timed out"
       ]
     },
     "saratoga-national-historical-park": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-12-22T14:26:35.545000+00:00",
+      "lastChecked": "2027-01-02T06:53:11.812052+00:00",
       "errors": []
     },
     "saint-gaudens-national-historical-park": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-12-22T14:26:43.899158+00:00",
+      "lastChecked": "2027-01-02T06:53:45.441606+00:00",
       "errors": []
     },
     "salem-maritime-national-historical-park": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-22T14:27:01.532873+00:00",
+      "lastChecked": "2027-01-02T06:54:00.238426+00:00",
       "errors": []
     },
     "ste-genevieve-national-historical-park": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-22T14:27:12.049691+00:00",
-      "errors": [
-        "search or source HTTP 504"
-      ]
+      "lastChecked": "2027-01-02T06:54:17.302477+00:00",
+      "errors": []
     },
     "sitka-national-historical-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-22T14:27:22.567753+00:00",
-      "errors": [
-        "search or source HTTP 504"
-      ]
+      "lastChecked": "2027-01-02T06:54:35.655556+00:00",
+      "errors": []
     },
     "thomas-edison-national-historical-park": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-22T14:27:33.089550+00:00",
-      "errors": [
-        "search or source HTTP 504"
-      ]
+      "lastChecked": "2027-01-02T06:54:55.835248+00:00",
+      "errors": []
     },
     "tumacacori-national-historical-park": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-22T14:27:50.909216+00:00",
+      "lastChecked": "2027-01-02T06:55:12.087664+00:00",
       "errors": []
     },
     "valley-forge-national-historical-park": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-22T14:28:08.222181+00:00",
-      "errors": [
-        "search or source HTTP 504"
-      ]
+      "lastChecked": "2027-01-02T06:56:24.505673+00:00",
+      "errors": []
     },
     "war-in-the-pacific-national-historical-park": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-22T14:28:18.739555+00:00",
-      "errors": [
-        "search or source HTTP 504"
-      ]
+      "lastChecked": "2027-01-02T06:57:23.567980+00:00",
+      "errors": []
     },
     "weir-farm-national-historical-park": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-12-22T14:28:29.262146+00:00",
-      "errors": [
-        "search or source HTTP 504"
-      ]
+      "lastChecked": "2027-01-02T06:58:12.056169+00:00",
+      "errors": []
     },
     "women-s-rights-national-historical-park": {
       "accepted": 0,
       "candidates": 5,
-      "lastChecked": "2026-12-22T14:28:45.724267+00:00",
+      "lastChecked": "2027-01-02T06:59:11.357676+00:00",
       "errors": []
     },
     "allegheny-portage-railroad-national-historic-site": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-22T14:28:56.118488+00:00",
+      "lastChecked": "2027-01-02T06:59:56.218202+00:00",
       "errors": []
     },
     "amache-national-historic-site": {
       "accepted": 0,
       "candidates": 2,
-      "lastChecked": "2026-12-22T14:29:03.507988+00:00",
+      "lastChecked": "2027-01-02T07:00:07.778686+00:00",
       "errors": []
     },
     "andersonville-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-22T14:29:47.398435+00:00",
+      "lastChecked": "2027-01-02T07:00:23.510717+00:00",
       "errors": []
     },
     "andrew-johnson-national-historic-site": {
       "accepted": 0,
       "candidates": 8,
-      "lastChecked": "2026-12-22T14:29:57.973456+00:00",
-      "errors": [
-        "search or source HTTP 504"
-      ]
+      "lastChecked": "2027-01-02T07:01:12.213981+00:00",
+      "errors": []
     },
     "bent-s-old-fort-national-historic-site": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-22T14:30:08.491671+00:00",
+      "lastChecked": "2027-01-02T07:01:47.902038+00:00",
       "errors": [
-        "search or source HTTP 504"
+        "search failed: The read operation timed out"
       ]
     },
     "blackwell-school-national-historic-site": {
       "accepted": 0,
       "candidates": 0,
-      "lastChecked": "2026-12-22T14:30:10.113734+00:00",
+      "lastChecked": "2027-01-02T07:02:04.996157+00:00",
       "errors": []
     },
     "boston-african-american-national-historic-site": {
       "accepted": 0,
       "candidates": 3,
-      "lastChecked": "2026-12-22T14:30:43.177990+00:00",
-      "errors": []
+      "lastChecked": "2027-01-02T07:02:54.181291+00:00",
+      "errors": [
+        "search failed: The read operation timed out"
+      ]
     },
     "carl-sandburg-home-national-historic-site": {
       "accepted": 0,
       "candidates": 1,
-      "lastChecked": "2026-12-23T06:19:27.002500+00:00",
+      "lastChecked": "2027-01-02T07:03:49.167256+00:00",
       "errors": [
-        "search or source HTTP 504"
+        "asset fd78a33e-d4cd-4453-92c6-0da3571ab4a5: untrusted asset URL",
+        "asset cc18414b-127e-421d-959e-04521f8a5ed6: untrusted asset URL",
+        "asset fa0796f7-7629-43b5-afcc-f7d20b34eca0: untrusted asset URL",
+        "asset fe46db20-e4a4-4b1d-8819-731a9419632d: untrusted asset URL",
+        "asset 2fa6e05e-4d90-4264-ae22-470f4bcbfa40: untrusted asset URL",
+        "asset e3fe4589-b7ad-429b-ae56-fc41660c9b39: untrusted asset URL",
+        "asset 9b99981f-f88c-4070-b7c8-244cf9cb5bd2: untrusted asset URL",
+        "asset 894c4217-0295-448e-82b8-f13bd6305e5f: untrusted asset URL",
+        "asset 3cff6943-0ece-45af-8687-ffd1a9b73e3d: untrusted asset URL",
+        "asset d67524c3-7993-4e3e-8e98-ff8ceab5e7ab: untrusted asset URL"
       ]
     },
     "carter-g-woodson-home-national-historic-site": {
